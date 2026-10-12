@@ -1,0 +1,14 @@
+{
+  "name": "OpenFabrica",
+  "short_name": "OpenFabrica",
+  "description": "Open-source native apps and developer tools for makers.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#F9F9F8",
+  "theme_color": "#F9F9F8",
+  "icons": [
+    {"src": "/favicon.svg", "type": "image/svg+xml", "sizes": "any"},
+    {"src": "/apple-touch-icon.png", "type": "image/png", "sizes": "180x180"},
+    {"src": "/icon-512.png", "type": "image/png", "sizes": "512x512"}
+  ]
+}

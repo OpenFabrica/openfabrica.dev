@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenFabrica — つくる人のためのオープンソース・ネイティブアプリと開発者ツール</title>
+<meta name="description" content="OpenFabrica は、ネイティブデスクトップアプリ、開発者ツール、ローカルファーストなソフトウェアをつくるオープンソース工房です。Aster ターミナル、Glimmer 入力メソッド、MailFabrica など。">
+<link rel="canonical" href="https://openfabrica.dev/ja/">
+<link rel="alternate" hreflang="en" href="https://openfabrica.dev/">
+<link rel="alternate" hreflang="zh-CN" href="https://openfabrica.dev/zh/">
+<link rel="alternate" hreflang="ja" href="https://openfabrica.dev/ja/">
+<link rel="alternate" hreflang="x-default" href="https://openfabrica.dev/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Mike (rambocode)">
+<meta name="theme-color" content="#F9F9F8">
+<meta name="color-scheme" content="light">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OpenFabrica">
+<meta property="og:url" content="https://openfabrica.dev/ja/">
+<meta property="og:title" content="OpenFabrica — つくる人のための道具を、オープンに">
+<meta property="og:description" content="ネイティブデスクトップアプリ、開発者ツール、ローカルファーストなソフトウェアを GitHub でオープンに開発。">
+<meta property="og:image" content="https://openfabrica.dev/og-ja.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OpenFabrica — つくる人のための道具を、オープンに。">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@daveylan2">
+<meta name="twitter:title" content="OpenFabrica — つくる人のための道具を、オープンに">
+<meta name="twitter:description" content="ネイティブデスクトップアプリ、開発者ツール、ローカルファーストなソフトウェアを GitHub でオープンに開発。">
+<meta name="twitter:image" content="https://openfabrica.dev/og-ja.png">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable summary">
+<link rel="preload" href="/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://openfabrica.dev/#org",
+      "name": "OpenFabrica",
+      "url": "https://openfabrica.dev/",
+      "logo": "https://openfabrica.dev/apple-touch-icon.png",
+      "description": "Open source tools and models for makers, builders, and creatives: native desktop apps, developer tools and local-first software.",
+      "sameAs": ["https://github.com/OpenFabrica"],
+      "founder": {"@id": "https://openfabrica.dev/#mike"}
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://openfabrica.dev/#website",
+      "url": "https://openfabrica.dev/",
+      "name": "OpenFabrica",
+      "inLanguage": "ja",
+      "publisher": {"@id": "https://openfabrica.dev/#org"}
+    },
+    {
+      "@type": "Person",
+      "@id": "https://openfabrica.dev/#mike",
+      "name": "Mike",
+      "alternateName": ["rambocode", "daveylan2"],
+      "description": "Engineer who writes about AI developer tools, vibe coding and open source at AI SOP Lab.",
+      "sameAs": ["https://x.com/daveylan2", "https://github.com/rambocode"]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://openfabrica.dev/#projects",
+      "name": "OpenFabrica projects",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "item": {
+          "@type": "SoftwareApplication", "name": "Aster",
+          "description": "A native macOS terminal workspace built in pure AppKit and powered by the Ghostty engine, with tabs, recursive splits, a file browser, an editor, SSH workspaces and Claude Code / Codex session tracking.",
+          "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 14+",
+          "url": "https://github.com/OpenFabrica/aster", "license": "https://opensource.org/licenses/MIT",
+          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+          "author": {"@id": "https://openfabrica.dev/#org"}}},
+        {"@type": "ListItem", "position": 2, "item": {
+          "@type": "SoftwareApplication", "name": "Glimmer", "alternateName": "微明",
+          "description": "A cross-platform pinyin and Wubi input method written in Rust, with local-model reranking and inline translations for language learners. No uploads, no accounts.",
+          "applicationCategory": "UtilitiesApplication", "operatingSystem": "macOS, Windows, Linux",
+          "url": "https://github.com/OpenFabrica/glimmer", "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+          "author": {"@id": "https://openfabrica.dev/#org"}}},
+        {"@type": "ListItem", "position": 3, "item": {
+          "@type": "SoftwareSourceCode", "name": "MailFabrica",
+          "description": "A native desktop email client in Rust with an egui interface, HTML email rendering and theme-based grouping, inspired by Foxmail.",
+          "programmingLanguage": "Rust", "codeRepository": "https://github.com/OpenFabrica/mailfabrica"}},
+        {"@type": "ListItem", "position": 4, "item": {
+          "@type": "SoftwareSourceCode", "name": "Cortex",
+          "description": "A team agent desktop workspace shipped as an Electron app and a Next.js web app from one TypeScript monorepo.",
+          "programmingLanguage": "TypeScript", "codeRepository": "https://github.com/rambocode/cortex-work"}},
+        {"@type": "ListItem", "position": 5, "item": {
+          "@type": "SoftwareSourceCode", "name": "Shishi", "alternateName": "拾事",
+          "description": "A local-only to-do app for macOS built in pure AppKit, with areas, projects, quick entry and import from Things 3.",
+          "programmingLanguage": "Swift", "codeRepository": "https://github.com/rambocode/Shishi"}},
+        {"@type": "ListItem", "position": 6, "item": {
+          "@type": "SoftwareSourceCode", "name": "Tidy",
+          "description": "A macOS disk space cleanup app.",
+          "codeRepository": "https://github.com/rambocode/tidy"}}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://openfabrica.dev/#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "OpenFabrica とは？", "acceptedAnswer": {"@type": "Answer", "text": "OpenFabrica は、メイカー・開発者・クリエイターのためにネイティブデスクトップアプリ、開発者ツール、ローカルファーストなソフトウェアをつくるオープンソースの GitHub オーガニゼーション（github.com/OpenFabrica）です。Aster、Glimmer、MailFabrica、Cortex、Shishi（拾事）、Tidy などのプロジェクトがあります。"}},
+        {"@type": "Question", "name": "Aster とは？", "acceptedAnswer": {"@type": "Answer", "text": "Aster は Swift と AppKit で書かれ、Ghostty ターミナルエンジンで動くネイティブ macOS ターミナルワークスペースです。ターミナル、ファイルブラウザ、エディタ、プレビューをひとつのウィンドウにまとめ、タブ、再帰的な分割、SSH ワークスペース、Claude Code / Codex セッションのステータス表示に対応しています。MIT ライセンスで、macOS 14 以降が必要です。"}},
+        {"@type": "Question", "name": "Glimmer（微明）とは？", "acceptedAnswer": {"@type": "Answer", "text": "Glimmer（微明）は Rust で書かれたクロスプラットフォームの中国語入力メソッドで、青簡（Qingjian）から派生しました。ピンインを文単位で入力するとローカルモデルが候補を並べ替え、学習中の言語での短い訳も表示します。macOS・Windows・Linux に対応し、データは一切アップロードしません。ライセンスは GPL-3.0-or-later です。"}},
+        {"@type": "Question", "name": "対応プラットフォームは？", "acceptedAnswer": {"@type": "Answer", "text": "Aster、Shishi、Tidy は macOS アプリです。Glimmer は macOS・Windows・Linux に対応。MailFabrica は Rust 製のデスクトップメールクライアント、Cortex は Electron デスクトップアプリと Next.js Web アプリの両方で提供されます。"}},
+        {"@type": "Question", "name": "コードは無料で使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "ソースコードはすべて GitHub で公開しています。ライセンスはプロジェクトごとに異なり、Aster は MIT、Glimmer は GPL-3.0-or-later です。詳しくは各リポジトリの LICENSE ファイルをご確認ください。"}},
+        {"@type": "Question", "name": "どうやって貢献できますか？", "acceptedAnswer": {"@type": "Answer", "text": "GitHub でリポジトリに Star をつける、Issue を立てる、プルリクエストを送る、どれも歓迎です。誤字の修正から新機能まで、どんな大きさの貢献でも大歓迎です。"}},
+        {"@type": "Question", "name": "誰が運営していますか？", "acceptedAnswer": {"@type": "Answer", "text": "OpenFabrica は Mike（X：@daveylan2、GitHub：rambocode）がはじめました。AI SOP Lab で AI 開発ツール、バイブコーディング、オープンソースについて発信しているエンジニアです。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+@font-face{font-family:"Geist";src:url("/fonts/Geist-Variable.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url("/fonts/GeistMono-Variable.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url("/fonts/instrument-serif-latin-400-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+.s12{grid-column:span 12}
+html:lang(zh-CN) .of-h1,html:lang(ja) .of-h1{font-size:50px!important;line-height:1.15!important;letter-spacing:-0.02em!important}
+html:lang(zh-CN) .of-h2,html:lang(ja) .of-h2{letter-spacing:-0.01em!important;line-height:1.15!important}
+@media (max-width:960px){html:lang(zh-CN) .of-h1,html:lang(ja) .of-h1{font-size:48px!important}}
+@media (max-width:600px){html:lang(zh-CN) .of-h1,html:lang(ja) .of-h1{font-size:31px!important}html:lang(zh-CN) .of-h2,html:lang(ja) .of-h2{font-size:30px!important}}
+.of-lang a{padding:6px 8px;color:#55555C;font-size:12px;line-height:1}
+.of-lang a:hover{color:#111113;background:#EDEDEA}
+.of-lang a[aria-current="page"]{background:#111113;color:#F9F9F8}
+@media (max-width:600px){.of-gh-text{display:none}.of-lang{padding:0 8px!important}.of-lang a{padding:6px 6px}}
+.of-skip{position:absolute;left:-9999px;top:8px;z-index:50;padding:10px 14px;background:#111113;color:#F9F9F8!important}
+.of-skip:focus{left:8px}
+a:focus-visible{outline:2px solid #FF5A1F;outline-offset:2px}
+.of-faq{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}
+.of-q{padding:28px 48px}
+.of-q h3{margin:0;font-size:18px;font-weight:600;letter-spacing:-0.01em;line-height:1.4}
+.of-a{padding:28px 48px 28px 32px}
+.of-a p{margin:0;font-size:15px;line-height:1.7;color:#55555C;max-width:640px}
+@media (max-width:960px){.of-faq{grid-template-columns:minmax(0,1fr);gap:0}.of-faq>.of-q:not(:first-child){border-top:1px solid #DEDEDA}.of-q{padding:24px 20px 0}.of-a{padding:10px 20px 24px}.of-q,.of-a{background:#F9F9F8}}
+body{margin:0;background:#F9F9F8}
+a{color:#111113;text-decoration:none}a:hover{color:#111113}
+.of-frame{max-width:1200px;margin:0 auto;border-left:1px solid #DEDEDA;border-right:1px solid #DEDEDA;position:relative;box-sizing:border-box}
+.of-sec{border-bottom:1px solid #DEDEDA}
+.of-frame.mk::before,.of-frame.mk::after{content:"";position:absolute;bottom:-6px;width:11px;height:11px;z-index:3;background:linear-gradient(#111113,#111113) center/11px 1px no-repeat,linear-gradient(#111113,#111113) center/1px 11px no-repeat}
+.of-frame.mk::before{left:-6px}.of-frame.mk::after{right:-6px}
+.of-lines{display:grid;gap:1px;background:#DEDEDA}
+.of-lines>*{background:#F9F9F8}
+.of-hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.of-bento{grid-template-columns:repeat(12,minmax(0,1fr))}
+.s3{grid-column:span 3}.s4{grid-column:span 4}.s5{grid-column:span 5}.s6{grid-column:span 6}.s7{grid-column:span 7}.r2{grid-row:span 2}
+.of-cell{transition:background-color .2s ease}
+a.of-cell:hover{background:#FFFFFF}
+a.of-cell:hover .of-arrow{transform:translate(2px,-2px)}
+.of-arrow{transition:transform .2s ease}
+.of-stack{grid-template-columns:repeat(6,minmax(0,1fr))}
+.of-four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.of-two{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+.of-nav-links{display:flex;align-items:stretch}
+@media (max-width:960px){
+.of-hero,.of-two{grid-template-columns:minmax(0,1fr)}
+.s3,.s4,.s5,.s6,.s7{grid-column:span 12}.r2{grid-row:auto}
+.of-four{grid-template-columns:repeat(2,minmax(0,1fr))}
+.of-stack{grid-template-columns:repeat(3,minmax(0,1fr))}
+.of-h1{font-size:56px!important}
+}
+@media (max-width:600px){
+.of-four{grid-template-columns:minmax(0,1fr)}
+.of-stack{grid-template-columns:repeat(2,minmax(0,1fr))}
+.of-nav-hide{display:none!important}
+.of-h1{font-size:42px!important}
+.of-h2{font-size:34px!important}
+.of-pad{padding:28px 20px!important}
+}
+</style>
+</head>
+<body>
+<a class="of-skip" href="#main">本文へスキップ</a>
+<div style="background: #F9F9F8; color: #111113; font-family: Geist, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', Meiryo, ui-sans-serif, system-ui, sans-serif; min-height: 100vh; overflow-x: hidden">
+
+<!-- ========== NAV ========== -->
+<header class="of-sec" style="position: sticky; top: 0; z-index: 20; background: rgba(249,249,248,0.88); backdrop-filter: blur(10px)">
+<div class="of-frame mk" style="display: flex; align-items: stretch; justify-content: space-between; height: 60px">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; padding: 0 20px; font-weight: 600; font-size: 16px; letter-spacing: -0.01em">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="0.5" y="0.5" width="23" height="23" rx="5" fill="#111113"></rect><path d="M6 8.5h12M6 12h12M6 15.5h12" stroke="#F9F9F8" stroke-width="1.4" stroke-linecap="round"></path><path d="M9.5 5.5v13M14.5 5.5v13" stroke="#FF5A1F" stroke-width="1.4" stroke-linecap="round"></path></svg>
+<span>OpenFabrica</span>
+</a>
+<nav class="of-nav-links" aria-label="Main" style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 13px">
+<a class="of-nav-hide" href="#projects" style="display: flex; align-items: center; padding: 0 20px; border-left: 1px solid #DEDEDA; color: #55555C">プロジェクト</a>
+<a class="of-nav-hide" href="#principles" style="display: flex; align-items: center; padding: 0 20px; border-left: 1px solid #DEDEDA; color: #55555C">理念</a>
+<a class="of-nav-hide" href="#faq" style="display: flex; align-items: center; padding: 0 20px; border-left: 1px solid #DEDEDA; color: #55555C">よくある質問</a>
+<a class="of-nav-hide" href="#maker" style="display: flex; align-items: center; padding: 0 20px; border-left: 1px solid #DEDEDA; color: #55555C">つくり手</a>
+<div class="of-lang" style="display: flex; align-items: center; gap: 2px; padding: 0 12px; border-left: 1px solid #DEDEDA"><a href="/" hreflang="en" lang="en" data-l="en">EN</a><a href="/zh/" hreflang="zh-CN" lang="zh-CN" data-l="zh">中文</a><a href="/ja/" hreflang="ja" lang="ja" data-l="ja" aria-current="page">日本語</a></div>
+<a href="https://github.com/OpenFabrica" aria-label="OpenFabrica on GitHub" style="display: flex; align-items: center; gap: 8px; padding: 0 20px; background: #111113; color: #F9F9F8">
+<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"></path></svg>
+<span class="of-gh-text">GitHub</span>
+</a>
+</nav>
+</div>
+</header>
+
+<main id="main">
+<!-- ========== HERO ========== -->
+<section id="top" class="of-sec">
+<div class="of-frame mk">
+<div class="of-lines of-hero">
+<div class="of-pad" style="display: flex; flex-direction: column; gap: 28px; padding: 72px 48px 64px">
+<div style="display: inline-flex; align-self: flex-start; align-items: center; gap: 10px; padding: 6px 12px; border: 1px solid #DEDEDA; background: #FFFFFF; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #55555C">
+<span style="display: inline-block; width: 7px; height: 7px; background: #FF5A1F"></span>
+オープンソース工房
+</div>
+<h1 class="of-h1" style="margin: 0; font-size: 76px; line-height: 0.98; letter-spacing: -0.045em; font-weight: 600">つくる人の<br>道具を、<span style="font-family: 'Instrument Serif', 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', serif; font-style: normal; font-weight: 400; letter-spacing: -0.02em">オープンに。</span></h1>
+<p style="margin: 0; max-width: 480px; font-size: 17px; line-height: 1.6; color: #55555C">OpenFabrica は、メイカー・開発者・クリエイターのために、ネイティブデスクトップアプリ、開発者ツール、ローカルファーストなソフトウェアをつくっています。コードはすべて GitHub で公開しています。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0; margin-top: 8px">
+<a href="#projects" style="display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 24px; background: #111113; color: #F9F9F8; font-weight: 500; font-size: 15px">プロジェクトを見る
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</a>
+<a href="https://github.com/OpenFabrica" style="display: inline-flex; align-items: center; height: 52px; padding: 0 22px; border: 1px solid #111113; background: #FFFFFF; font-size: 14px; font-family: 'Geist Mono', ui-monospace, monospace">github.com/OpenFabrica</a>
+</div>
+</div>
+
+<!-- graph-paper cell with terminal -->
+<div class="of-pad" style="display: flex; align-items: center; justify-content: center; padding: 48px 40px; background-color: #F9F9F8; background-image: linear-gradient(#EAEAE7 1px, transparent 1px), linear-gradient(90deg, #EAEAE7 1px, transparent 1px); background-size: 24px 24px">
+<div style="width: 100%; max-width: 460px; border: 1px solid #111113; background: #111113; box-shadow: 8px 8px 0 #FF5A1F">
+<div style="display: flex; align-items: center; justify-content: space-between; height: 34px; padding: 0 12px; border-bottom: 1px solid #2A2A2E; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11.5px; color: #9A9AA2">
+<span>~/openfabrica — zsh</span>
+<span style="display: flex; gap: 6px"><span style="width: 9px; height: 9px; border: 1px solid #55555C"></span><span style="width: 9px; height: 9px; border: 1px solid #55555C"></span><span style="width: 9px; height: 9px; background: #FF5A1F"></span></span>
+</div>
+<div style="padding: 20px; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 13px; line-height: 1.85; color: #E4E4E7">
+<div><span style="color: #FF5A1F">❯</span> ls</div>
+<div style="color: #9A9AA2; display: flex; flex-wrap: wrap; column-gap: 16px">
+<span>aster/</span><span>glimmer/</span><span>mailfabrica/</span><span>cortex/</span><span>shishi/</span><span>tidy/</span><span>tandem/</span>
+</div>
+<div style="margin-top: 8px"><span style="color: #FF5A1F">❯</span> git clone github.com/OpenFabrica/aster</div>
+<div style="color: #9A9AA2">Cloning into 'aster'… done.</div>
+<div style="margin-top: 8px"><span style="color: #FF5A1F">❯</span> cat MANIFESTO</div>
+<div style="color: #9A9AA2">native · local-first · open by default</div>
+<div style="margin-top: 8px"><span style="color: #FF5A1F">❯</span> <span style="display: inline-block; width: 8px; height: 15px; vertical-align: -3px; background: #E4E4E7"></span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ========== STACK STRIP ========== -->
+<section class="of-sec">
+<div class="of-frame mk">
+<div class="of-lines of-stack" style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 13px; color: #55555C">
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 20px"><span style="font-size: 11px; color: #75757C">LANG</span><span style="color: #111113">Swift / AppKit</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 20px"><span style="font-size: 11px; color: #75757C">LANG</span><span style="color: #111113">Rust</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 20px"><span style="font-size: 11px; color: #75757C">LANG</span><span style="color: #111113">TypeScript</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 20px"><span style="font-size: 11px; color: #75757C">ENGINE</span><span style="color: #111113">Ghostty · Zig</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 20px"><span style="font-size: 11px; color: #75757C">UI</span><span style="color: #111113">egui · Electron</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 20px"><span style="font-size: 11px; color: #75757C">RUNS ON</span><span style="color: #111113">macOS · Win · Linux</span></div>
+</div>
+</div>
+</section>
+
+<!-- ========== PROJECTS ========== -->
+<section id="projects" class="of-sec">
+<div class="of-frame mk">
+<div class="of-pad" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; padding: 64px 48px 40px; border-bottom: 1px solid #DEDEDA">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #55555C">[01] プロジェクト</span>
+<h2 class="of-h2" style="margin: 0; font-size: 52px; line-height: 1; letter-spacing: -0.04em; font-weight: 600">いま<span style="font-family: 'Instrument Serif', 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', serif; font-style: normal; font-weight: 400; letter-spacing: -0.01em">つくっている</span>もの</h2>
+</div>
+<p style="margin: 0; max-width: 360px; font-size: 15px; line-height: 1.6; color: #55555C">OpenFabrica オーガニゼーションのプロジェクトと、近日移行予定の個人リポジトリ。</p>
+</div>
+
+<div class="of-lines of-bento">
+
+<!-- Aster -->
+<a class="of-cell s7 r2" href="https://github.com/OpenFabrica/aster" style="display: flex; flex-direction: column; gap: 20px; padding: 32px">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #75757C">P.01 — Swift · MIT</span>
+<h3 style="margin: 0; font-size: 30px; font-weight: 600; letter-spacing: -0.03em">Aster</h3>
+</div>
+<svg class="of-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
+</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #55555C; max-width: 520px">ターミナル、ファイル、プレビューをひとつにまとめたネイティブ macOS ワークスペース。Ghostty エンジンで動く純 AppKit 製で、再帰的な分割、SSH ワークスペース、Claude Code / Codex セッションのライブステータスに対応。</p>
+<div style="flex-grow: 1; min-height: 250px; display: grid; grid-template-columns: minmax(0,0.8fr) minmax(0,1.2fr); grid-template-rows: minmax(0,1fr) minmax(0,1fr); gap: 1px; background: #2A2A2E; border: 1px solid #111113; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11.5px; line-height: 1.7">
+<div style="grid-row: span 2; padding: 14px; background: #161618; color: #9A9AA2">
+<div style="color: #E4E4E7">▾ aster</div>
+<div style="padding-left: 12px">▸ Sources</div>
+<div style="padding-left: 12px">▸ Vendor</div>
+<div style="padding-left: 12px; color: #FF5A1F">README.md</div>
+<div style="padding-left: 12px">Package.swift</div>
+<div style="padding-left: 12px">LICENSE</div>
+</div>
+<div style="padding: 14px; background: #111113; color: #C4C4CA">
+<div><span style="color: #FF5A1F">■</span> claude · refactor split view</div>
+<div style="color: #75757C">  editing SplitTree.swift…</div>
+<div><span style="color: #75757C">□</span> codex · write tests</div>
+</div>
+<div style="padding: 14px; background: #111113; color: #C4C4CA">
+<div><span style="color: #FF5A1F">❯</span> ssh build-box</div>
+<div style="color: #75757C">connected · 3 tabs restored</div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11.5px">
+<span style="padding: 4px 8px; border: 1px solid #DEDEDA; background: #FFFFFF; color: #55555C">macOS 14+</span>
+<span style="padding: 4px 8px; border: 1px solid #DEDEDA; background: #FFFFFF; color: #55555C">ターミナル</span>
+<span style="padding: 4px 8px; border: 1px solid #DEDEDA; background: #FFFFFF; color: #55555C">エージェント連携</span>
+</div>
+</a>
+
+<!-- Glimmer -->
+<a class="of-cell s5" href="https://github.com/OpenFabrica/glimmer" style="display: flex; flex-direction: column; gap: 16px; padding: 32px">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #75757C">P.02 — Rust · GPL-3.0</span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.03em">Glimmer <span style="color: #75757C; font-weight: 500">微明</span></h3>
+</div>
+<svg class="of-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #55555C">クロスプラットフォームの入力メソッド。ピンインを文単位で入力すると、ローカルモデルが候補を並べ替え、学習中の言語での訳も表示。アップロードなし、アカウント不要。</p>
+<div style="border: 1px solid #111113; background: #FFFFFF; box-shadow: 4px 4px 0 #111113">
+<div style="padding: 8px 12px; border-bottom: 1px solid #DEDEDA; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #55555C">jintian tianqi henhao</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 10px 12px; font-size: 14px">
+<span><span style="display: inline-block; padding: 0 5px; margin-right: 4px; background: #FF5A1F; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11px">1</span>今天天气很好 <span style="color: #75757C; font-size: 12px">nice weather today</span></span>
+<span style="color: #55555C">2 今天</span>
+</div>
+</div>
+</a>
+
+<!-- Cortex -->
+<a class="of-cell s5" href="https://github.com/rambocode/cortex-work" style="display: flex; flex-direction: column; gap: 16px; padding: 32px">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #75757C">P.03 — TypeScript</span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.03em">Cortex</h3>
+</div>
+<svg class="of-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #55555C">チームが AI エージェントと並んで働くためのデスクトップワークスペース。Electron アプリと Next.js Web アプリをひとつの monorepo から提供。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11.5px">
+<span style="padding: 4px 8px; border: 1px solid #DEDEDA; background: #FFFFFF; color: #55555C">デスクトップ + WEB</span>
+<span style="padding: 4px 8px; border: 1px dashed #9A9AA2; color: #55555C">→ 組織へ移行予定</span>
+</div>
+</a>
+
+<!-- Shishi -->
+<a class="of-cell s4" href="https://github.com/rambocode/Shishi" style="display: flex; flex-direction: column; gap: 16px; padding: 28px">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #75757C">P.04 — Swift</span>
+<h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.03em">Shishi <span style="color: #75757C; font-weight: 500">拾事</span></h3>
+</div>
+<svg class="of-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
+</div>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #55555C">純 AppKit 製の、ローカル専用 macOS ToDo アプリ。エリア、プロジェクト、クイック入力、Things 3 からのインポートに対応。</p>
+<div style="display: flex; flex-direction: column; border: 1px solid #DEDEDA; background: #FFFFFF; font-size: 13px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-bottom: 1px solid #EDEDEA; color: #75757C; text-decoration: line-through"><span style="width: 13px; height: 13px; background: #FF5A1F; border: 1px solid #111113; box-sizing: border-box"></span>v0.3 をリリース</div>
+<div style="display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-bottom: 1px solid #EDEDEA"><span style="width: 13px; height: 13px; border: 1px solid #111113; box-sizing: border-box"></span>Things の取り込みを確認</div>
+<div style="display: flex; align-items: center; gap: 10px; padding: 8px 12px"><span style="width: 13px; height: 13px; border: 1px solid #111113; box-sizing: border-box"></span>リリースノートを書く</div>
+</div>
+<span style="align-self: flex-start; padding: 4px 8px; border: 1px dashed #9A9AA2; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11.5px; color: #55555C">→ 組織へ移行予定</span>
+</a>
+
+<!-- Tidy -->
+<a class="of-cell s4" href="https://github.com/rambocode/tidy" style="display: flex; flex-direction: column; gap: 16px; padding: 28px">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #75757C">P.05 — macOS</span>
+<h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.03em">Tidy</h3>
+</div>
+<svg class="of-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
+</div>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #55555C">Mac のディスクを圧迫しているものを見つけて片づけます。キャッシュ、ビルドの残骸、忘れられたダウンロードなど。</p>
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 14px; border: 1px solid #DEDEDA; background: #FFFFFF">
+<div style="display: flex; height: 14px; border: 1px solid #111113">
+<span style="width: 34%; background: #FF5A1F; border-right: 1px solid #111113"></span>
+<span style="width: 22%; background: #111113; border-right: 1px solid #111113"></span>
+<span style="width: 14%; background-image: repeating-linear-gradient(45deg, #111113 0 1px, transparent 1px 5px)"></span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 14px; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11.5px; color: #55555C">
+<span>CACHES</span><span>XCODE</span><span>NODE_MODULES</span>
+</div>
+</div>
+<span style="align-self: flex-start; padding: 4px 8px; border: 1px dashed #9A9AA2; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11.5px; color: #55555C">→ 組織へ移行予定</span>
+</a>
+
+<!-- MailFabrica -->
+<a class="of-cell s4" href="https://github.com/OpenFabrica/mailfabrica" style="display: flex; flex-direction: column; gap: 16px; padding: 28px">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #75757C">P.06 — Rust · egui</span>
+<h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.03em">MailFabrica</h3>
+</div>
+<svg class="of-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
+</div>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #55555C">HTML 表示とテーマ別グルーピングを備えたネイティブデスクトップメールクライアント。Foxmail 流のワークフローを Rust で再構築。</p>
+<div style="display: flex; flex-direction: column; border: 1px solid #DEDEDA; background: #FFFFFF; font-size: 13px">
+<div style="display: flex; justify-content: space-between; gap: 10px; padding: 8px 12px; border-bottom: 1px solid #EDEDEA"><span>リリースノート</span><span style="color: #75757C; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11px">プロジェクト</span></div>
+<div style="display: flex; justify-content: space-between; gap: 10px; padding: 8px 12px; border-bottom: 1px solid #EDEDEA"><span>週刊ダイジェスト</span><span style="color: #75757C; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11px">読みもの</span></div>
+<div style="display: flex; justify-content: space-between; gap: 10px; padding: 8px 12px"><span>請求書 #0420</span><span style="color: #75757C; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11px">経理</span></div>
+</div>
+</a>
+
+<!-- In the workshop -->
+<div class="of-cell s12" style="display: flex; flex-direction: column; gap: 14px; padding: 28px; background-color: #F9F9F8; background-image: radial-gradient(#CFCFCB 1px, transparent 1px); background-size: 14px 14px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #75757C">P.08 — 初期段階</span>
+<h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.03em">工房で制作中</h3>
+</div>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #55555C; max-width: 360px">公開しながら形になりつつある初期段階のリポジトリ。オーガニゼーションをウォッチして追いかけてください。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 13px">
+<a href="https://github.com/OpenFabrica/gridfabrica" style="padding: 8px 12px; border: 1px solid #111113; background: #FFFFFF">gridfabrica ↗</a>
+<a href="https://github.com/OpenFabrica/wordfabrica" style="padding: 8px 12px; border: 1px solid #111113; background: #FFFFFF">wordfabrica ↗</a>
+<a href="https://github.com/rambocode/tandem" style="padding: 8px 12px; border: 1px dashed #111113; background: #FFFFFF">tandem ↗</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ========== PRINCIPLES ========== -->
+<section id="principles" class="of-sec">
+<div class="of-frame mk">
+<div class="of-pad" style="display: flex; flex-direction: column; gap: 14px; padding: 64px 48px 40px; border-bottom: 1px solid #DEDEDA">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #55555C">[02] 理念</span>
+<h2 class="of-h2" style="margin: 0; font-size: 52px; line-height: 1; letter-spacing: -0.04em; font-weight: 600">ここでの<span style="font-family: 'Instrument Serif', 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', serif; font-style: normal; font-weight: 400; letter-spacing: -0.01em">ものづくり</span></h2>
+</div>
+<div class="of-lines of-four">
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 28px">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 40px; font-weight: 400; letter-spacing: -0.04em; color: #C4C4C0">01</span>
+<h3 style="margin: 0; font-size: 18px; font-weight: 600">ネイティブ優先</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #55555C">Mac では AppKit、要所では Rust。ブラウザの仮装ではなく、マシンになじむアプリを。</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 28px">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 40px; font-weight: 400; letter-spacing: -0.04em; color: #C4C4C0">02</span>
+<h3 style="margin: 0; font-size: 18px; font-weight: 600">ローカルファースト</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #55555C">データはあなたのディスクに。アカウントの強制も、勝手なアップロードもありません。クラウド機能はオプトインです。</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 28px">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 40px; font-weight: 400; letter-spacing: -0.04em; color: #C4C4C0">03</span>
+<h3 style="margin: 0; font-size: 18px; font-weight: 600">デフォルトでオープン</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #55555C">ソース、Issue、ロードマップは GitHub に。フォークして、直して、自分の版を出してください。</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #111113; color: #F9F9F8">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 40px; font-weight: 400; letter-spacing: -0.04em; color: #FF5A1F">04</span>
+<h3 style="margin: 0; font-size: 18px; font-weight: 600">エージェントと共につくる</h3>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #B4B4BA">AI コーディングエージェントと肩を並べる小さなチーム。すべてオープンに、エージェント向けの指示ファイルもリポジトリに同梱しています。</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section id="faq" class="of-sec" aria-labelledby="faq-title">
+<div class="of-frame mk">
+<div class="of-pad" style="display: flex; flex-direction: column; gap: 14px; padding: 64px 48px 40px; border-bottom: 1px solid #DEDEDA">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #55555C">[03] よくある質問</span>
+<h2 id="faq-title" class="of-h2" style="margin: 0; font-size: 52px; line-height: 1; letter-spacing: -0.04em; font-weight: 600">よくある<span style="font-family: 'Instrument Serif', 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', serif; font-style: normal; font-weight: 400; letter-spacing: -0.01em">質問</span></h2>
+</div>
+<div class="of-lines of-faq">
+<div class="of-q"><h3>OpenFabrica とは？</h3></div>
+<div class="of-a"><p>OpenFabrica は、メイカー・開発者・クリエイターのためにネイティブデスクトップアプリ、開発者ツール、ローカルファーストなソフトウェアをつくるオープンソースの GitHub オーガニゼーション（github.com/OpenFabrica）です。Aster、Glimmer、MailFabrica、Cortex、Shishi（拾事）、Tidy などのプロジェクトがあります。</p></div>
+<div class="of-q"><h3>Aster とは？</h3></div>
+<div class="of-a"><p>Aster は Swift と AppKit で書かれ、Ghostty ターミナルエンジンで動くネイティブ macOS ターミナルワークスペースです。ターミナル、ファイルブラウザ、エディタ、プレビューをひとつのウィンドウにまとめ、タブ、再帰的な分割、SSH ワークスペース、Claude Code / Codex セッションのステータス表示に対応しています。MIT ライセンスで、macOS 14 以降が必要です。</p></div>
+<div class="of-q"><h3>Glimmer（微明）とは？</h3></div>
+<div class="of-a"><p>Glimmer（微明）は Rust で書かれたクロスプラットフォームの中国語入力メソッドで、青簡（Qingjian）から派生しました。ピンインを文単位で入力するとローカルモデルが候補を並べ替え、学習中の言語での短い訳も表示します。macOS・Windows・Linux に対応し、データは一切アップロードしません。ライセンスは GPL-3.0-or-later です。</p></div>
+<div class="of-q"><h3>対応プラットフォームは？</h3></div>
+<div class="of-a"><p>Aster、Shishi、Tidy は macOS アプリです。Glimmer は macOS・Windows・Linux に対応。MailFabrica は Rust 製のデスクトップメールクライアント、Cortex は Electron デスクトップアプリと Next.js Web アプリの両方で提供されます。</p></div>
+<div class="of-q"><h3>コードは無料で使えますか？</h3></div>
+<div class="of-a"><p>ソースコードはすべて GitHub で公開しています。ライセンスはプロジェクトごとに異なり、Aster は MIT、Glimmer は GPL-3.0-or-later です。詳しくは各リポジトリの LICENSE ファイルをご確認ください。</p></div>
+<div class="of-q"><h3>どうやって貢献できますか？</h3></div>
+<div class="of-a"><p>GitHub でリポジトリに Star をつける、Issue を立てる、プルリクエストを送る、どれも歓迎です。誤字の修正から新機能まで、どんな大きさの貢献でも大歓迎です。</p></div>
+<div class="of-q"><h3>誰が運営していますか？</h3></div>
+<div class="of-a"><p>OpenFabrica は Mike（X：@daveylan2、GitHub：rambocode）がはじめました。AI SOP Lab で AI 開発ツール、バイブコーディング、オープンソースについて発信しているエンジニアです。</p></div>
+</div>
+</div>
+</section>
+
+
+<!-- ========== MAKER + CTA ========== -->
+<section id="maker" class="of-sec">
+<div class="of-frame mk">
+<div class="of-lines of-two">
+<div class="of-pad" style="display: flex; flex-direction: column; gap: 22px; padding: 56px 48px">
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #55555C">[04] 参加する</span>
+<h2 class="of-h2" style="margin: 0; font-size: 52px; line-height: 1; letter-spacing: -0.04em; font-weight: 600">椅子を引いて、どうぞ。<span style="font-family: 'Instrument Serif', 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', serif; font-style: normal; font-weight: 400; letter-spacing: -0.01em">工房は開いています。</span></h2>
+<p style="margin: 0; max-width: 460px; font-size: 16px; line-height: 1.6; color: #55555C">Star、Issue、プルリクエスト。どんな大きさの貢献も歓迎です。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0">
+<a href="https://github.com/OpenFabrica" style="display: inline-flex; align-items: center; height: 52px; padding: 0 24px; background: #FF5A1F; border: 1px solid #111113; color: #111113; font-weight: 600; font-size: 15px">GitHub でフォロー</a>
+<a href="https://github.com/OpenFabrica/aster" style="display: inline-flex; align-items: center; height: 52px; padding: 0 24px; border: 1px solid #111113; border-left: none; background: #FFFFFF; font-weight: 500; font-size: 15px">Aster を試す</a>
+</div>
+</div>
+<div class="of-pad" style="display: flex; flex-direction: column; justify-content: space-between; gap: 28px; padding: 56px 40px">
+<div style="display: flex; align-items: center; gap: 16px">
+<div style="flex: none; display: flex; align-items: center; justify-content: center; width: 60px; height: 60px; background: #111113; color: #FF5A1F; font-family: 'Instrument Serif', 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', serif; font-style: normal; font-size: 34px">M</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 18px; font-weight: 600">Mike がはじめました</span>
+<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #55555C">AI SOP LAB</span>
+</div>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #55555C">エンジニアで、いじり好き。AI SOP Lab で AI 開発ツール、バイブコーディング、オープンソースについて発信しています。</p>
+<div style="display: flex; flex-direction: column; border: 1px solid #DEDEDA; background: #FFFFFF; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 13px">
+<a href="https://x.com/daveylan2" style="display: flex; justify-content: space-between; align-items: center; min-height: 44px; padding: 0 14px; border-bottom: 1px solid #DEDEDA"><span>X / @daveylan2</span><span aria-hidden="true">↗</span></a>
+<a href="https://github.com/rambocode" style="display: flex; justify-content: space-between; align-items: center; min-height: 44px; padding: 0 14px"><span>GitHub / rambocode</span><span aria-hidden="true">↗</span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+<!-- ========== FOOTER WORDMARK ========== -->
+<footer>
+<div class="of-frame" style="overflow: hidden; padding-bottom: 36px">
+<div class="of-pad" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 48px; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #55555C">
+<span>© 2026 OPENFABRICA</span>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<a href="https://github.com/OpenFabrica" style="color: #55555C">GITHUB</a>
+<a href="https://x.com/daveylan2" style="color: #55555C">X</a>
+<a href="#projects" style="color: #55555C">プロジェクト</a>
+</div>
+</div>
+<div aria-hidden="true" style="padding: 0 24px; font-size: clamp(44px, 14vw, 176px); line-height: 0.9; font-weight: 600; letter-spacing: -0.06em; color: #111113; white-space: nowrap; text-align: center">OpenFabrica<span style="color: #FF5A1F">.</span></div>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
