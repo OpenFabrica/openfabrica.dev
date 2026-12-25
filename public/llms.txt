@@ -1,19 +1,24 @@
 # OpenFabrica
 
-> OpenFabrica is an open-source workshop on GitHub (https://github.com/OpenFabrica) that builds native desktop apps, developer tools and local-first software for makers, builders and creatives. Started by Mike (@daveylan2 on X, rambocode on GitHub).
+> OpenFabrica is an open-source workshop on GitHub (https://github.com/OpenFabrica) that builds native desktop apps, developer tools and local-first software for makers, builders and creatives. Started by Z.He (@daveylan2 on X, rambocode on GitHub).
 
-Principles: native first (Swift/AppKit on macOS, Rust where it counts), local first (no forced accounts, no silent uploads), open by default (source on GitHub), built alongside AI coding agents.
+Principles: native first (Swift/AppKit on macOS, Rust and Go where it counts), local first (no forced accounts, no silent uploads), open by default (source on GitHub), built alongside AI coding agents.
 
 ## Projects
 
-- [Aster](https://github.com/OpenFabrica/aster): Native macOS terminal workspace in pure AppKit, powered by the Ghostty engine. Tabs, recursive splits, file browser, editor, previews, SSH workspaces, Claude Code / Codex session tracking. Swift, MIT, macOS 14+.
-- [Glimmer 微明](https://github.com/OpenFabrica/glimmer): Cross-platform input method in Rust (derived from Qingjian). Sentence-level pinyin with local-model reranking, inline translations for language learners, bundled Wubi codebooks. macOS, Windows, Linux. GPL-3.0-or-later.
-- [MailFabrica](https://github.com/OpenFabrica/mailfabrica): Native desktop email client in Rust with an egui interface, HTML email rendering and theme-based grouping, inspired by Foxmail.
+- [Aster](https://aster.foo) ([GitHub](https://github.com/OpenFabrica/aster)): Native macOS terminal workspace in pure AppKit, powered by the Ghostty engine. Tabs, recursive splits, file browser, editor, previews, SSH workspaces, Claude Code / Codex session tracking. Swift, MIT, macOS 14+.
+- [Glimmer 微明](https://glimmerinput.app) ([GitHub](https://github.com/OpenFabrica/glimmer)): Cross-platform input method in Rust (derived from Qingjian). Sentence-level pinyin with local-model reranking, inline translations for language learners (English / Japanese / Spanish), orange unfamiliar-word hints, bundled Wubi codebooks. macOS, Windows, Linux. GPL-3.0-or-later.
 - [Cortex](https://github.com/rambocode/cortex-work): Team agent desktop workspace; Electron desktop app and Next.js web app in one TypeScript monorepo. Moving to the OpenFabrica org.
+- [Piesi](https://github.com/OpenFabrica/piesi): Modern native macOS archiver with a cross-platform Rust core. Automatic GBK encoding detection, Finder Quick Look previews, clean extraction skipping __MACOSX/.DS_Store, AES-256 encryption, and cross-platform CLI (Windows / Linux). MIT / Apache-2.0.
+- [MailFabrica](https://github.com/OpenFabrica/mailfabrica): Fast desktop email client built with Go and Wails v3 with a Foxmail-style compact three-pane layout, multiple IMAP/SMTP accounts, theme-based grouping, AI assistant, CLI and MCP.
+- [Tandem](https://github.com/rambocode/tandem): Mac and iPhone clipboard, screenshot, OCR and screen recording tool over encrypted local LAN with no accounts and no cloud. Moving to the OpenFabrica org.
 - [Shishi 拾事](https://github.com/rambocode/Shishi): Local-only to-do app for macOS in pure AppKit, organized like Things 3, with Things 3 import. Moving to the OpenFabrica org.
-- [Tidy](https://github.com/rambocode/tidy): macOS disk space cleanup app. Moving to the OpenFabrica org.
-- [Tandem](https://github.com/rambocode/tandem): Moving to the OpenFabrica org.
-- Early stage: [gridfabrica](https://github.com/OpenFabrica/gridfabrica), [wordfabrica](https://github.com/OpenFabrica/wordfabrica) (Rust).
+- [Tidy](https://github.com/rambocode/tidy): macOS disk space cleanup app that lists everything before deleting. Moving to the OpenFabrica org.
+- Early stage: [gridfabrica](https://github.com/OpenFabrica/gridfabrica) (pure Rust spreadsheet for desktop and web), [wordfabrica](https://github.com/OpenFabrica/wordfabrica) (pure Rust word processor with native .docx support).
+
+## Guides
+
+- [pstack Skills Guide](https://openfabrica.github.io/pstack-guide/): Curated guide to 60 Claude Code engineering skills and 24 engineering principles.
 
 ## Links
 

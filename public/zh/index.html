@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OpenFabrica — 为创造者打造的开源原生应用与开发者工具</title>
-<meta name="description" content="OpenFabrica 是一个开源工坊，打造原生桌面应用、开发者工具和本地优先软件：Aster 终端、Glimmer 微明输入法、MailFabrica 邮件客户端等。">
+<meta name="description" content="OpenFabrica 是一个开源工坊，打造原生桌面应用、开发者工具和本地优先软件：Aster 终端、Glimmer 微明输入法、Cortex、Piesi、MailFabrica、Tandem 等。">
 <link rel="canonical" href="https://openfabrica.dev/zh/">
 <link rel="alternate" hreflang="en" href="https://openfabrica.dev/">
 <link rel="alternate" hreflang="zh-CN" href="https://openfabrica.dev/zh/">
 <link rel="alternate" hreflang="ja" href="https://openfabrica.dev/ja/">
 <link rel="alternate" hreflang="x-default" href="https://openfabrica.dev/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="author" content="Mike (rambocode)">
-<meta name="theme-color" content="#F9F9F8">
-<meta name="color-scheme" content="light">
+<meta name="author" content="Z.He (rambocode)">
+<meta name="theme-color" content="#0b0c10">
+<meta name="color-scheme" content="dark">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OpenFabrica">
@@ -37,6 +37,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable summary">
 <link rel="preload" href="/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
 
 <script type="application/ld+json">
 {
@@ -50,7 +51,7 @@
       "logo": "https://openfabrica.dev/apple-touch-icon.png",
       "description": "Open source tools and models for makers, builders, and creatives: native desktop apps, developer tools and local-first software.",
       "sameAs": ["https://github.com/OpenFabrica"],
-      "founder": {"@id": "https://openfabrica.dev/#mike"}
+      "founder": {"@id": "https://openfabrica.dev/#zhe"}
     },
     {
       "@type": "WebSite",
@@ -62,8 +63,8 @@
     },
     {
       "@type": "Person",
-      "@id": "https://openfabrica.dev/#mike",
-      "name": "Mike",
+      "@id": "https://openfabrica.dev/#zhe",
+      "name": "Z.He",
       "alternateName": ["rambocode", "daveylan2"],
       "description": "Engineer who writes about AI developer tools, vibe coding and open source at AI SOP Lab.",
       "sameAs": ["https://x.com/daveylan2", "https://github.com/rambocode"]
@@ -77,31 +78,46 @@
           "@type": "SoftwareApplication", "name": "Aster",
           "description": "A native macOS terminal workspace built in pure AppKit and powered by the Ghostty engine, with tabs, recursive splits, a file browser, an editor, SSH workspaces and Claude Code / Codex session tracking.",
           "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 14+",
-          "url": "https://github.com/OpenFabrica/aster", "license": "https://opensource.org/licenses/MIT",
+          "url": "https://aster.foo", "license": "https://opensource.org/licenses/MIT",
           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
           "author": {"@id": "https://openfabrica.dev/#org"}}},
         {"@type": "ListItem", "position": 2, "item": {
           "@type": "SoftwareApplication", "name": "Glimmer", "alternateName": "微明",
           "description": "A cross-platform pinyin and Wubi input method written in Rust, with local-model reranking and inline translations for language learners. No uploads, no accounts.",
           "applicationCategory": "UtilitiesApplication", "operatingSystem": "macOS, Windows, Linux",
-          "url": "https://github.com/OpenFabrica/glimmer", "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+          "url": "https://glimmerinput.app", "license": "https://www.gnu.org/licenses/gpl-3.0.html",
           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
           "author": {"@id": "https://openfabrica.dev/#org"}}},
         {"@type": "ListItem", "position": 3, "item": {
-          "@type": "SoftwareSourceCode", "name": "MailFabrica",
-          "description": "A native desktop email client in Rust with an egui interface, HTML email rendering and theme-based grouping, inspired by Foxmail.",
-          "programmingLanguage": "Rust", "codeRepository": "https://github.com/OpenFabrica/mailfabrica"}},
-        {"@type": "ListItem", "position": 4, "item": {
           "@type": "SoftwareSourceCode", "name": "Cortex",
           "description": "A team agent desktop workspace shipped as an Electron app and a Next.js web app from one TypeScript monorepo.",
           "programmingLanguage": "TypeScript", "codeRepository": "https://github.com/rambocode/cortex-work"}},
+        {"@type": "ListItem", "position": 4, "item": {
+          "@type": "SoftwareApplication", "name": "Piesi",
+          "description": "A modern native macOS archiver with a Rust core, automatic GBK filename detection, Finder Quick Look previews, clean extraction and cross-platform CLI.",
+          "applicationCategory": "UtilitiesApplication", "operatingSystem": "macOS, Windows, Linux",
+          "url": "https://github.com/OpenFabrica/piesi", "license": "https://opensource.org/licenses/MIT",
+          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+          "author": {"@id": "https://openfabrica.dev/#org"}}},
         {"@type": "ListItem", "position": 5, "item": {
+          "@type": "SoftwareApplication", "name": "MailFabrica",
+          "description": "A fast desktop email client built with Go and Wails v3 with a compact Foxmail-style three-pane layout, multiple IMAP/SMTP accounts, theme grouping, AI assistant, CLI and MCP.",
+          "applicationCategory": "CommunicationApplication", "operatingSystem": "macOS, Windows, Linux",
+          "url": "https://github.com/OpenFabrica/mailfabrica",
+          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+          "author": {"@id": "https://openfabrica.dev/#org"}}},
+        {"@type": "ListItem", "position": 6, "item": {
+          "@type": "SoftwareApplication", "name": "Tandem",
+          "description": "Mac and iPhone clipboard, screenshot, OCR and screen recording tool over encrypted local LAN with no accounts and no cloud.",
+          "applicationCategory": "UtilitiesApplication", "operatingSystem": "macOS, iOS",
+          "url": "https://github.com/rambocode/tandem"}},
+        {"@type": "ListItem", "position": 7, "item": {
           "@type": "SoftwareSourceCode", "name": "Shishi", "alternateName": "拾事",
           "description": "A local-only to-do app for macOS built in pure AppKit, with areas, projects, quick entry and import from Things 3.",
           "programmingLanguage": "Swift", "codeRepository": "https://github.com/rambocode/Shishi"}},
-        {"@type": "ListItem", "position": 6, "item": {
+        {"@type": "ListItem", "position": 8, "item": {
           "@type": "SoftwareSourceCode", "name": "Tidy",
-          "description": "A macOS disk space cleanup app.",
+          "description": "A macOS disk space cleanup app that lists everything before deleting.",
           "codeRepository": "https://github.com/rambocode/tidy"}}
       ]
     },
@@ -109,427 +125,961 @@
       "@type": "FAQPage",
       "@id": "https://openfabrica.dev/#faq",
       "mainEntity": [
-        {"@type": "Question", "name": "OpenFabrica 是什么？", "acceptedAnswer": {"@type": "Answer", "text": "OpenFabrica 是一个开源 GitHub 组织（github.com/OpenFabrica），为创客、开发者和创作者打造原生桌面应用、开发者工具和本地优先软件。项目包括 Aster、Glimmer 微明、MailFabrica、Cortex、拾事 Shishi 和 Tidy。"}},
+        {"@type": "Question", "name": "OpenFabrica 是什么？", "acceptedAnswer": {"@type": "Answer", "text": "OpenFabrica 是一个开源 GitHub 组织（github.com/OpenFabrica），为创客、开发者和创作者打造原生桌面应用、开发者工具和本地优先软件。项目包括 Aster、Glimmer 微明、Cortex、Piesi、MailFabrica、Tandem、拾事 Shishi、Tidy、gridfabrica 与 wordfabrica。"}},
         {"@type": "Question", "name": "Aster 是什么？", "acceptedAnswer": {"@type": "Answer", "text": "Aster 是用 Swift 和 AppKit 编写、基于 Ghostty 终端引擎的原生 macOS 终端工作区。它把终端、文件浏览器、编辑器和预览放在同一个窗口里，支持标签页、递归分屏、SSH 工作区，并能追踪 Claude Code 和 Codex 会话状态。采用 MIT 协议，需要 macOS 14 及以上版本。"}},
         {"@type": "Question", "name": "Glimmer 微明是什么？", "acceptedAnswer": {"@type": "Answer", "text": "Glimmer 微明是用 Rust 编写的跨平台输入法，源自青简。可以整句输入拼音，由本地模型对候选词重新排序，并在候选旁显示你正在学习的语言的简短释义。支持 macOS、Windows 和 Linux，不上传任何数据，采用 GPL-3.0-or-later 协议。"}},
-        {"@type": "Question", "name": "这些项目支持哪些平台？", "acceptedAnswer": {"@type": "Answer", "text": "Aster、拾事和 Tidy 是 macOS 应用。Glimmer 支持 macOS、Windows 和 Linux。MailFabrica 是 Rust 编写的桌面邮件客户端，Cortex 同时提供 Electron 桌面端和 Next.js Web 端。"}},
-        {"@type": "Question", "name": "代码可以免费使用吗？", "acceptedAnswer": {"@type": "Answer", "text": "所有源码都公开在 GitHub 上。每个项目有各自的开源协议：Aster 为 MIT，Glimmer 为 GPL-3.0-or-later。具体请查看各仓库的 LICENSE 文件。"}},
+        {"@type": "Question", "name": "这些项目支持哪些平台？", "acceptedAnswer": {"@type": "Answer", "text": "Aster、Piesi、拾事和 Tidy 是 macOS 应用（Piesi 同时提供 Windows / Linux CLI）。Tandem 通过加密局域网连接 macOS 与 iOS。Glimmer、MailFabrica、gridfabrica 和 wordfabrica 支持跨平台桌面端，Cortex 同时提供 Electron 桌面端和 Next.js Web 端。"}},
+        {"@type": "Question", "name": "代码可以免费使用吗？", "acceptedAnswer": {"@type": "Answer", "text": "所有源码都公开在 GitHub 上。每个项目有各自的开源协议：Aster 为 MIT，Piesi 为 MIT / Apache-2.0，Glimmer 为 GPL-3.0-or-later。具体请查看各仓库的 LICENSE 文件。"}},
         {"@type": "Question", "name": "如何参与贡献？", "acceptedAnswer": {"@type": "Answer", "text": "在 GitHub 上点 Star、提 Issue 或发 Pull Request 都可以。从修正错别字到新功能，任何大小的贡献都欢迎。"}},
-        {"@type": "Question", "name": "谁在维护 OpenFabrica？", "acceptedAnswer": {"@type": "Answer", "text": "OpenFabrica 由 Mike 发起（X：@daveylan2，GitHub：rambocode）。他是一名工程师，在 AI SOP Lab 分享 AI 开发工具、Vibe Coding 和开源相关内容。"}}
+        {"@type": "Question", "name": "谁在维护 OpenFabrica？", "acceptedAnswer": {"@type": "Answer", "text": "OpenFabrica 由 Z.He 发起（X：@daveylan2，GitHub：rambocode）。他是一名工程师，在 AI SOP Lab 分享 AI 开发工具、Vibe Coding 和开源相关内容。"}}
       ]
     }
   ]
 }
 </script>
-
-<style>
-@font-face{font-family:"Geist";src:url("/fonts/Geist-Variable.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
-@font-face{font-family:"Geist Mono";src:url("/fonts/GeistMono-Variable.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
-@font-face{font-family:"Instrument Serif";src:url("/fonts/instrument-serif-latin-400-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-.s12{grid-column:span 12}
-html:lang(zh-CN) .of-h1,html:lang(ja) .of-h1{font-size:50px!important;line-height:1.15!important;letter-spacing:-0.02em!important}
-html:lang(zh-CN) .of-h2,html:lang(ja) .of-h2{letter-spacing:-0.01em!important;line-height:1.15!important}
-@media (max-width:960px){html:lang(zh-CN) .of-h1,html:lang(ja) .of-h1{font-size:48px!important}}
-@media (max-width:600px){html:lang(zh-CN) .of-h1,html:lang(ja) .of-h1{font-size:31px!important}html:lang(zh-CN) .of-h2,html:lang(ja) .of-h2{font-size:30px!important}}
-.of-lang a{padding:6px 8px;color:#55555C;font-size:12px;line-height:1}
-.of-lang a:hover{color:#111113;background:#EDEDEA}
-.of-lang a[aria-current="page"]{background:#111113;color:#F9F9F8}
-@media (max-width:600px){.of-gh-text{display:none}.of-lang{padding:0 8px!important}.of-lang a{padding:6px 6px}}
-.of-skip{position:absolute;left:-9999px;top:8px;z-index:50;padding:10px 14px;background:#111113;color:#F9F9F8!important}
-.of-skip:focus{left:8px}
-a:focus-visible{outline:2px solid #FF5A1F;outline-offset:2px}
-.of-faq{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}
-.of-q{padding:28px 48px}
-.of-q h3{margin:0;font-size:18px;font-weight:600;letter-spacing:-0.01em;line-height:1.4}
-.of-a{padding:28px 48px 28px 32px}
-.of-a p{margin:0;font-size:15px;line-height:1.7;color:#55555C;max-width:640px}
-@media (max-width:960px){.of-faq{grid-template-columns:minmax(0,1fr);gap:0}.of-faq>.of-q:not(:first-child){border-top:1px solid #DEDEDA}.of-q{padding:24px 20px 0}.of-a{padding:10px 20px 24px}.of-q,.of-a{background:#F9F9F8}}
-body{margin:0;background:#F9F9F8}
-a{color:#111113;text-decoration:none}a:hover{color:#111113}
-.of-frame{max-width:1200px;margin:0 auto;border-left:1px solid #DEDEDA;border-right:1px solid #DEDEDA;position:relative;box-sizing:border-box}
-.of-sec{border-bottom:1px solid #DEDEDA}
-.of-frame.mk::before,.of-frame.mk::after{content:"";position:absolute;bottom:-6px;width:11px;height:11px;z-index:3;background:linear-gradient(#111113,#111113) center/11px 1px no-repeat,linear-gradient(#111113,#111113) center/1px 11px no-repeat}
-.of-frame.mk::before{left:-6px}.of-frame.mk::after{right:-6px}
-.of-lines{display:grid;gap:1px;background:#DEDEDA}
-.of-lines>*{background:#F9F9F8}
-.of-hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
-.of-bento{grid-template-columns:repeat(12,minmax(0,1fr))}
-.s3{grid-column:span 3}.s4{grid-column:span 4}.s5{grid-column:span 5}.s6{grid-column:span 6}.s7{grid-column:span 7}.r2{grid-row:span 2}
-.of-cell{transition:background-color .2s ease}
-a.of-cell:hover{background:#FFFFFF}
-a.of-cell:hover .of-arrow{transform:translate(2px,-2px)}
-.of-arrow{transition:transform .2s ease}
-.of-stack{grid-template-columns:repeat(6,minmax(0,1fr))}
-.of-four{grid-template-columns:repeat(4,minmax(0,1fr))}
-.of-two{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
-.of-nav-links{display:flex;align-items:stretch}
-@media (max-width:960px){
-.of-hero,.of-two{grid-template-columns:minmax(0,1fr)}
-.s3,.s4,.s5,.s6,.s7{grid-column:span 12}.r2{grid-row:auto}
-.of-four{grid-template-columns:repeat(2,minmax(0,1fr))}
-.of-stack{grid-template-columns:repeat(3,minmax(0,1fr))}
-.of-h1{font-size:56px!important}
-}
-@media (max-width:600px){
-.of-four{grid-template-columns:minmax(0,1fr)}
-.of-stack{grid-template-columns:repeat(2,minmax(0,1fr))}
-.of-nav-hide{display:none!important}
-.of-h1{font-size:42px!important}
-.of-h2{font-size:34px!important}
-.of-pad{padding:28px 20px!important}
-}
-</style>
 </head>
-<body>
-<a class="of-skip" href="#main">跳到正文</a>
-<div style="background: #F9F9F8; color: #111113; font-family: Geist, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', ui-sans-serif, system-ui, sans-serif; min-height: 100vh; overflow-x: hidden">
+<body data-motion="on">
+  <a class="skip" href="#main">跳至正文</a>
 
-<!-- ========== NAV ========== -->
-<header class="of-sec" style="position: sticky; top: 0; z-index: 20; background: rgba(249,249,248,0.88); backdrop-filter: blur(10px)">
-<div class="of-frame mk" style="display: flex; align-items: stretch; justify-content: space-between; height: 60px">
-<a href="#top" style="display: flex; align-items: center; gap: 10px; padding: 0 20px; font-weight: 600; font-size: 16px; letter-spacing: -0.01em">
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="0.5" y="0.5" width="23" height="23" rx="5" fill="#111113"></rect><path d="M6 8.5h12M6 12h12M6 15.5h12" stroke="#F9F9F8" stroke-width="1.4" stroke-linecap="round"></path><path d="M9.5 5.5v13M14.5 5.5v13" stroke="#FF5A1F" stroke-width="1.4" stroke-linecap="round"></path></svg>
-<span>OpenFabrica</span>
-</a>
-<nav class="of-nav-links" aria-label="Main" style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 13px">
-<a class="of-nav-hide" href="#projects" style="display: flex; align-items: center; padding: 0 20px; border-left: 1px solid #DEDEDA; color: #55555C">项目</a>
-<a class="of-nav-hide" href="#principles" style="display: flex; align-items: center; padding: 0 20px; border-left: 1px solid #DEDEDA; color: #55555C">理念</a>
-<a class="of-nav-hide" href="#faq" style="display: flex; align-items: center; padding: 0 20px; border-left: 1px solid #DEDEDA; color: #55555C">常见问题</a>
-<a class="of-nav-hide" href="#maker" style="display: flex; align-items: center; padding: 0 20px; border-left: 1px solid #DEDEDA; color: #55555C">作者</a>
-<div class="of-lang" style="display: flex; align-items: center; gap: 2px; padding: 0 12px; border-left: 1px solid #DEDEDA"><a href="/" hreflang="en" lang="en" data-l="en">EN</a><a href="/zh/" hreflang="zh-CN" lang="zh-CN" data-l="zh" aria-current="page">中文</a><a href="/ja/" hreflang="ja" lang="ja" data-l="ja">日本語</a></div>
-<a href="https://github.com/OpenFabrica" aria-label="OpenFabrica on GitHub" style="display: flex; align-items: center; gap: 8px; padding: 0 20px; background: #111113; color: #F9F9F8">
-<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"></path></svg>
-<span class="of-gh-text">GitHub</span>
-</a>
-</nav>
-</div>
-</header>
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="OpenFabrica">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+            <rect x="0.5" y="0.5" width="23" height="23" fill="#14161c" stroke="#3c404e"></rect>
+            <path d="M5.5 8.5h13M5.5 12h13M5.5 15.5h13" stroke="#f2f1ec" stroke-width="1.4" stroke-linecap="square"></path>
+            <path d="M9.5 5.5v13M14.5 5.5v13" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="square"></path>
+          </svg>
+        </span>
+        <span>OpenFabrica</span>
+        <span class="brand-tag">DEV</span>
+      </a>
 
-<main id="main">
-<!-- ========== HERO ========== -->
-<section id="top" class="of-sec">
-<div class="of-frame mk">
-<div class="of-lines of-hero">
-<div class="of-pad" style="display: flex; flex-direction: column; gap: 28px; padding: 72px 48px 64px">
-<div style="display: inline-flex; align-self: flex-start; align-items: center; gap: 10px; padding: 6px 12px; border: 1px solid #DEDEDA; background: #FFFFFF; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #55555C">
-<span style="display: inline-block; width: 7px; height: 7px; background: #FF5A1F"></span>
-开源工坊
-</div>
-<h1 class="of-h1" style="margin: 0; font-size: 76px; line-height: 0.98; letter-spacing: -0.045em; font-weight: 600">为创造者造工具，<br><span style="font-family: 'Instrument Serif', 'Songti SC', 'Noto Serif SC', 'STSong', serif; font-style: normal; font-weight: 400; letter-spacing: -0.02em">每一行都公开。</span></h1>
-<p style="margin: 0; max-width: 480px; font-size: 17px; line-height: 1.6; color: #55555C">OpenFabrica 为创客、开发者和创作者打造原生桌面应用、开发者工具和本地优先软件。所有代码都公开在 GitHub 上。</p>
-<div style="display: flex; flex-wrap: wrap; gap: 0; margin-top: 8px">
-<a href="#projects" style="display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 24px; background: #111113; color: #F9F9F8; font-weight: 500; font-size: 15px">浏览项目
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-</a>
-<a href="https://github.com/OpenFabrica" style="display: inline-flex; align-items: center; height: 52px; padding: 0 22px; border: 1px solid #111113; background: #FFFFFF; font-size: 14px; font-family: 'Geist Mono', ui-monospace, monospace">github.com/OpenFabrica</a>
-</div>
-</div>
+      <nav class="main-nav" aria-label="Main">
+        <a href="#flagship">旗舰项目</a>
+        <a href="#tools">实用工具</a>
+        <a href="#matrix">全部仓库</a>
+        <a class="nav-skill-link" href="https://openfabrica.github.io/pstack-guide/" target="_blank" rel="noopener noreferrer">
+          <span>Skill 整理</span>
+          <span aria-hidden="true" style="font-size: 11px; color: var(--accent)">↗</span>
+        </a>
+        <a href="#principles">理念</a>
+        <a href="#faq">常见问题</a>
+        <a href="#about">关于</a>
+      </nav>
 
-<!-- graph-paper cell with terminal -->
-<div class="of-pad" style="display: flex; align-items: center; justify-content: center; padding: 48px 40px; background-color: #F9F9F8; background-image: linear-gradient(#EAEAE7 1px, transparent 1px), linear-gradient(90deg, #EAEAE7 1px, transparent 1px); background-size: 24px 24px">
-<div style="width: 100%; max-width: 460px; border: 1px solid #111113; background: #111113; box-shadow: 8px 8px 0 #FF5A1F">
-<div style="display: flex; align-items: center; justify-content: space-between; height: 34px; padding: 0 12px; border-bottom: 1px solid #2A2A2E; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11.5px; color: #9A9AA2">
-<span>~/openfabrica — zsh</span>
-<span style="display: flex; gap: 6px"><span style="width: 9px; height: 9px; border: 1px solid #55555C"></span><span style="width: 9px; height: 9px; border: 1px solid #55555C"></span><span style="width: 9px; height: 9px; background: #FF5A1F"></span></span>
-</div>
-<div style="padding: 20px; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 13px; line-height: 1.85; color: #E4E4E7">
-<div><span style="color: #FF5A1F">❯</span> ls</div>
-<div style="color: #9A9AA2; display: flex; flex-wrap: wrap; column-gap: 16px">
-<span>aster/</span><span>glimmer/</span><span>mailfabrica/</span><span>cortex/</span><span>shishi/</span><span>tidy/</span><span>tandem/</span>
-</div>
-<div style="margin-top: 8px"><span style="color: #FF5A1F">❯</span> git clone github.com/OpenFabrica/aster</div>
-<div style="color: #9A9AA2">Cloning into 'aster'… done.</div>
-<div style="margin-top: 8px"><span style="color: #FF5A1F">❯</span> cat MANIFESTO</div>
-<div style="color: #9A9AA2">native · local-first · open by default</div>
-<div style="margin-top: 8px"><span style="color: #FF5A1F">❯</span> <span style="display: inline-block; width: 8px; height: 15px; vertical-align: -3px; background: #E4E4E7"></span></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
+      <div class="header-socials">
+        <a href="https://x.com/daveylan2" target="_blank" rel="noopener noreferrer" aria-label="X @daveylan2">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
+          </svg>
+          <span class="social-handle">@daveylan2</span>
+        </a>
+        <a href="https://github.com/OpenFabrica" target="_blank" rel="noopener noreferrer" aria-label="GitHub OpenFabrica">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"></path>
+          </svg>
+          <span class="social-handle">OpenFabrica</span>
+        </a>
+        <div class="lang-switch" aria-label="Language">
+          <a href="/" hreflang="en" lang="en" data-l="en">EN</a>
+          <a href="/zh/" hreflang="zh-CN" lang="zh-CN" data-l="zh" aria-current="page">中文</a>
+          <a href="/ja/" hreflang="ja" lang="ja" data-l="ja">日本語</a>
+        </div>
+      </div>
+    </div>
+  </header>
 
-<!-- ========== STACK STRIP ========== -->
-<section class="of-sec">
-<div class="of-frame mk">
-<div class="of-lines of-stack" style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 13px; color: #55555C">
-<div style="display: flex; flex-direction: column; gap: 4px; padding: 20px"><span style="font-size: 11px; color: #75757C">LANG</span><span style="color: #111113">Swift / AppKit</span></div>
-<div style="display: flex; flex-direction: column; gap: 4px; padding: 20px"><span style="font-size: 11px; color: #75757C">LANG</span><span style="color: #111113">Rust</span></div>
-<div style="display: flex; flex-direction: column; gap: 4px; padding: 20px"><span style="font-size: 11px; color: #75757C">LANG</span><span style="color: #111113">TypeScript</span></div>
-<div style="display: flex; flex-direction: column; gap: 4px; padding: 20px"><span style="font-size: 11px; color: #75757C">ENGINE</span><span style="color: #111113">Ghostty · Zig</span></div>
-<div style="display: flex; flex-direction: column; gap: 4px; padding: 20px"><span style="font-size: 11px; color: #75757C">UI</span><span style="color: #111113">egui · Electron</span></div>
-<div style="display: flex; flex-direction: column; gap: 4px; padding: 20px"><span style="font-size: 11px; color: #75757C">RUNS ON</span><span style="color: #111113">macOS · Win · Linux</span></div>
-</div>
-</div>
-</section>
+  <main id="main">
+    <!-- ========== HERO: HIGH-ART ASYMMETRIC FOUNDRY STAGE ========== -->
+    <section id="top" class="hero-section">
+      <div class="wrap hero">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="tiny-cross" aria-hidden="true">+</span>OPENFABRICA<span class="eyebrow-slash">/</span><span>开源工坊</span>
+          </p>
 
-<!-- ========== PROJECTS ========== -->
-<section id="projects" class="of-sec">
-<div class="of-frame mk">
-<div class="of-pad" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; padding: 64px 48px 40px; border-bottom: 1px solid #DEDEDA">
-<div style="display: flex; flex-direction: column; gap: 14px">
-<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #55555C">[01] 项目</span>
-<h2 class="of-h2" style="margin: 0; font-size: 52px; line-height: 1; letter-spacing: -0.04em; font-weight: 600">正在<span style="font-family: 'Instrument Serif', 'Songti SC', 'Noto Serif SC', 'STSong', serif; font-style: normal; font-weight: 400; letter-spacing: -0.01em">打磨</span>的作品</h2>
-</div>
-<p style="margin: 0; max-width: 360px; font-size: 15px; line-height: 1.6; color: #55555C">OpenFabrica 组织下的项目，以及即将迁入的个人仓库。</p>
-</div>
+          <h1>
+            <span class="hero-line-muted">为创造者造工具，</span>
+            <span>把原生软件</span>
+            <span class="hero-draft-frame">
+              <span>公开打造</span><span class="accent">。</span>
+              <i class="mk-cross mk-tl" aria-hidden="true"></i>
+              <i class="mk-cross mk-br" aria-hidden="true"></i>
+            </span>
+          </h1>
 
-<div class="of-lines of-bento">
+          <div class="hero-stamp-row">
+            <span class="hero-pill-tag">NATIVE · LOCAL-FIRST</span>
+          </div>
 
-<!-- Aster -->
-<a class="of-cell s7 r2" href="https://github.com/OpenFabrica/aster" style="display: flex; flex-direction: column; gap: 20px; padding: 32px">
-<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px">
-<div style="display: flex; flex-direction: column; gap: 6px">
-<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #75757C">P.01 — Swift · MIT</span>
-<h3 style="margin: 0; font-size: 30px; font-weight: 600; letter-spacing: -0.03em">Aster</h3>
-</div>
-<svg class="of-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
-</div>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #55555C; max-width: 520px">一个原生 macOS 工作区，终端、文件和预览都在同一个窗口里。纯 AppKit 构建，基于 Ghostty 引擎，支持递归分屏、SSH 工作区，并实时显示 Claude Code 和 Codex 会话状态。</p>
-<div style="flex-grow: 1; min-height: 250px; display: grid; grid-template-columns: minmax(0,0.8fr) minmax(0,1.2fr); grid-template-rows: minmax(0,1fr) minmax(0,1fr); gap: 1px; background: #2A2A2E; border: 1px solid #111113; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11.5px; line-height: 1.7">
-<div style="grid-row: span 2; padding: 14px; background: #161618; color: #9A9AA2">
-<div style="color: #E4E4E7">▾ aster</div>
-<div style="padding-left: 12px">▸ Sources</div>
-<div style="padding-left: 12px">▸ Vendor</div>
-<div style="padding-left: 12px; color: #FF5A1F">README.md</div>
-<div style="padding-left: 12px">Package.swift</div>
-<div style="padding-left: 12px">LICENSE</div>
-</div>
-<div style="padding: 14px; background: #111113; color: #C4C4CA">
-<div><span style="color: #FF5A1F">■</span> claude · refactor split view</div>
-<div style="color: #75757C">  editing SplitTree.swift…</div>
-<div><span style="color: #75757C">□</span> codex · write tests</div>
-</div>
-<div style="padding: 14px; background: #111113; color: #C4C4CA">
-<div><span style="color: #FF5A1F">❯</span> ssh build-box</div>
-<div style="color: #75757C">connected · 3 tabs restored</div>
-</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 6px; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11.5px">
-<span style="padding: 4px 8px; border: 1px solid #DEDEDA; background: #FFFFFF; color: #55555C">macOS 14+</span>
-<span style="padding: 4px 8px; border: 1px solid #DEDEDA; background: #FFFFFF; color: #55555C">终端</span>
-<span style="padding: 4px 8px; border: 1px solid #DEDEDA; background: #FFFFFF; color: #55555C">AGENT 工作流</span>
-</div>
-</a>
+          <p class="hero-lead">OpenFabrica 为创客、开发者和创作者打造原生桌面应用、开发者工具与本地优先软件。纯 AppKit、Rust 与 Go 构建，每一行代码都在 GitHub 公开。</p>
 
-<!-- Glimmer -->
-<a class="of-cell s5" href="https://github.com/OpenFabrica/glimmer" style="display: flex; flex-direction: column; gap: 16px; padding: 32px">
-<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px">
-<div style="display: flex; flex-direction: column; gap: 6px">
-<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #75757C">P.02 — Rust · GPL-3.0</span>
-<h3 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.03em">Glimmer <span style="color: #75757C; font-weight: 500">微明</span></h3>
-</div>
-<svg class="of-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
-</div>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #55555C">跨平台输入法。整句输入拼音，由本地模型重新排序候选词，还会附上你正在学习的语言的释义。不上传数据，无需账号。</p>
-<div style="border: 1px solid #111113; background: #FFFFFF; box-shadow: 4px 4px 0 #111113">
-<div style="padding: 8px 12px; border-bottom: 1px solid #DEDEDA; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #55555C">jintian tianqi henhao</div>
-<div style="display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 10px 12px; font-size: 14px">
-<span><span style="display: inline-block; padding: 0 5px; margin-right: 4px; background: #FF5A1F; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11px">1</span>今天天气很好 <span style="color: #75757C; font-size: 12px">nice weather today</span></span>
-<span style="color: #55555C">2 今天</span>
-</div>
-</div>
-</a>
+          <div class="hero-actions">
+            <a class="button button-accent" href="#flagship">
+              <span>走进开源工坊</span>
+              <span class="button-arrow" aria-hidden="true">↘</span>
+            </a>
+            <a class="quiet-link" href="#tools">实用工具</a>
+            <button id="cmdk-open-btn" class="hero-cmdk-link" type="button">
+              <span>速查</span>
+              <span class="hero-cmdk-kbd">⌘K</span>
+            </button>
+          </div>
 
-<!-- Cortex -->
-<a class="of-cell s5" href="https://github.com/rambocode/cortex-work" style="display: flex; flex-direction: column; gap: 16px; padding: 32px">
-<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px">
-<div style="display: flex; flex-direction: column; gap: 6px">
-<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #75757C">P.03 — TypeScript</span>
-<h3 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.03em">Cortex</h3>
-</div>
-<svg class="of-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
-</div>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #55555C">团队与 AI Agent 协同工作的桌面工作台。Electron 桌面端和 Next.js Web 端出自同一个 monorepo。</p>
-<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11.5px">
-<span style="padding: 4px 8px; border: 1px solid #DEDEDA; background: #FFFFFF; color: #55555C">桌面 + WEB</span>
-<span style="padding: 4px 8px; border: 1px dashed #9A9AA2; color: #55555C">→ 即将迁入组织</span>
-</div>
-</a>
+          <p class="hero-note">
+            <span>由</span>
+            <a href="#about"><strong>Z.He</strong></a>
+            <span>发起，与 AI Agent 及开源社区并肩打造。</span>
+          </p>
+        </div>
 
-<!-- Shishi -->
-<a class="of-cell s4" href="https://github.com/rambocode/Shishi" style="display: flex; flex-direction: column; gap: 16px; padding: 28px">
-<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px">
-<div style="display: flex; flex-direction: column; gap: 6px">
-<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #75757C">P.04 — Swift</span>
-<h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.03em">Shishi <span style="color: #75757C; font-weight: 500">拾事</span></h3>
-</div>
-<svg class="of-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
-</div>
-<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #55555C">纯 AppKit 构建的 macOS 本地待办应用。支持区域、项目、快速录入，可从 Things 3 导入。</p>
-<div style="display: flex; flex-direction: column; border: 1px solid #DEDEDA; background: #FFFFFF; font-size: 13px">
-<div style="display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-bottom: 1px solid #EDEDEA; color: #75757C; text-decoration: line-through"><span style="width: 13px; height: 13px; background: #FF5A1F; border: 1px solid #111113; box-sizing: border-box"></span>发布 v0.3 版本</div>
-<div style="display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-bottom: 1px solid #EDEDEA"><span style="width: 13px; height: 13px; border: 1px solid #111113; box-sizing: border-box"></span>检查 Things 导入</div>
-<div style="display: flex; align-items: center; gap: 10px; padding: 8px 12px"><span style="width: 13px; height: 13px; border: 1px solid #111113; box-sizing: border-box"></span>写发布说明</div>
-</div>
-<span style="align-self: flex-start; padding: 4px 8px; border: 1px dashed #9A9AA2; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11.5px; color: #55555C">→ 即将迁入组织</span>
-</a>
+        <div class="hero-stage" aria-label="OpenFabrica workshop visual showcase">
+          <div class="stage-topline">
+            <span><i class="stage-dot" aria-hidden="true"></i>THE OPEN FOUNDRY</span>
+            <button id="motion-toggle" class="motion-toggle" type="button" aria-pressed="false">
+              <span id="motion-label">暂停动效</span>
+              <span id="motion-icon" aria-hidden="true">Ⅱ</span>
+            </button>
+          </div>
 
-<!-- Tidy -->
-<a class="of-cell s4" href="https://github.com/rambocode/tidy" style="display: flex; flex-direction: column; gap: 16px; padding: 28px">
-<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px">
-<div style="display: flex; flex-direction: column; gap: 6px">
-<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #75757C">P.05 — macOS</span>
-<h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.03em">Tidy</h3>
-</div>
-<svg class="of-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
-</div>
-<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #55555C">找出占满 Mac 磁盘的东西并清理掉：缓存、构建残留、被遗忘的下载文件。</p>
-<div style="display: flex; flex-direction: column; gap: 10px; padding: 14px; border: 1px solid #DEDEDA; background: #FFFFFF">
-<div style="display: flex; height: 14px; border: 1px solid #111113">
-<span style="width: 34%; background: #FF5A1F; border-right: 1px solid #111113"></span>
-<span style="width: 22%; background: #111113; border-right: 1px solid #111113"></span>
-<span style="width: 14%; background-image: repeating-linear-gradient(45deg, #111113 0 1px, transparent 1px 5px)"></span>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 6px 14px; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11.5px; color: #55555C">
-<span>CACHES</span><span>XCODE</span><span>NODE_MODULES</span>
-</div>
-</div>
-<span style="align-self: flex-start; padding: 4px 8px; border: 1px dashed #9A9AA2; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11.5px; color: #55555C">→ 即将迁入组织</span>
-</a>
+          <div class="stage-axis" aria-hidden="true">NATIVE / LOCAL-FIRST / OPEN SOURCE</div>
 
-<!-- MailFabrica -->
-<a class="of-cell s4" href="https://github.com/OpenFabrica/mailfabrica" style="display: flex; flex-direction: column; gap: 16px; padding: 28px">
-<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px">
-<div style="display: flex; flex-direction: column; gap: 6px">
-<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #75757C">P.06 — Rust · egui</span>
-<h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.03em">MailFabrica</h3>
-</div>
-<svg class="of-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111113" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
-</div>
-<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #55555C">原生桌面邮件客户端，支持 HTML 渲染和按主题分组，用 Rust 重写 Foxmail 式的工作流。</p>
-<div style="display: flex; flex-direction: column; border: 1px solid #DEDEDA; background: #FFFFFF; font-size: 13px">
-<div style="display: flex; justify-content: space-between; gap: 10px; padding: 8px 12px; border-bottom: 1px solid #EDEDEA"><span>发布说明</span><span style="color: #75757C; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11px">项目</span></div>
-<div style="display: flex; justify-content: space-between; gap: 10px; padding: 8px 12px; border-bottom: 1px solid #EDEDEA"><span>每周摘要</span><span style="color: #75757C; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11px">阅读</span></div>
-<div style="display: flex; justify-content: space-between; gap: 10px; padding: 8px 12px"><span>发票 #0420</span><span style="color: #75757C; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11px">财务</span></div>
-</div>
-</a>
+          <a class="hero-main-board" href="#flagship" aria-label="Explore Aster">
+            <div class="board-blueprint-frame" aria-hidden="true">
+              <i class="bf-cross bf-tl"></i>
+              <i class="bf-cross bf-tr"></i>
+              <i class="bf-cross bf-bl"></i>
+              <i class="bf-cross bf-br"></i>
+            </div>
 
-<!-- In the workshop -->
-<div class="of-cell s12" style="display: flex; flex-direction: column; gap: 14px; padding: 28px; background-color: #F9F9F8; background-image: radial-gradient(#CFCFCB 1px, transparent 1px); background-size: 14px 14px">
-<div style="display: flex; flex-direction: column; gap: 6px">
-<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #75757C">P.08 — 早期阶段</span>
-<h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.03em">工坊里的新项目</h3>
-</div>
-<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #55555C; max-width: 360px">仍在早期、正在公开成形的仓库。关注组织即可跟进。</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 13px">
-<a href="https://github.com/OpenFabrica/gridfabrica" style="padding: 8px 12px; border: 1px solid #111113; background: #FFFFFF">gridfabrica ↗</a>
-<a href="https://github.com/OpenFabrica/wordfabrica" style="padding: 8px 12px; border: 1px solid #111113; background: #FFFFFF">wordfabrica ↗</a>
-<a href="https://github.com/rambocode/tandem" style="padding: 8px 12px; border: 1px dashed #111113; background: #FFFFFF">tandem ↗</a>
-</div>
-</div>
+            <div class="board-header">
+              <span>Aster · Native macOS Workspace</span>
+              <span class="board-header-right">01 / FLAGSHIP · SWIFT + GHOSTTY</span>
+            </div>
 
-</div>
-</div>
-</section>
+            <div class="board-media">
+              <img src="/images/hero-workbench.jpg" alt="OpenFabrica Aster native macOS workspace hero visual">
+              <span class="board-jump-tile" aria-hidden="true">↗</span>
+            </div>
+          </a>
 
-<!-- ========== PRINCIPLES ========== -->
-<section id="principles" class="of-sec">
-<div class="of-frame mk">
-<div class="of-pad" style="display: flex; flex-direction: column; gap: 14px; padding: 64px 48px 40px; border-bottom: 1px solid #DEDEDA">
-<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #55555C">[02] 理念</span>
-<h2 class="of-h2" style="margin: 0; font-size: 52px; line-height: 1; letter-spacing: -0.04em; font-weight: 600">我们<span style="font-family: 'Instrument Serif', 'Songti SC', 'Noto Serif SC', 'STSong', serif; font-style: normal; font-weight: 400; letter-spacing: -0.01em">怎么做</span>东西</h2>
-</div>
-<div class="of-lines of-four">
-<div style="display: flex; flex-direction: column; gap: 14px; padding: 28px">
-<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 40px; font-weight: 400; letter-spacing: -0.04em; color: #C4C4C0">01</span>
-<h3 style="margin: 0; font-size: 18px; font-weight: 600">原生优先</h3>
-<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #55555C">Mac 上用 AppKit，关键处用 Rust。应用就该像本地应用，而不是套了壳的浏览器。</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 14px; padding: 28px">
-<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 40px; font-weight: 400; letter-spacing: -0.04em; color: #C4C4C0">02</span>
-<h3 style="margin: 0; font-size: 18px; font-weight: 600">本地优先</h3>
-<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #55555C">数据留在你自己的硬盘上。不强制注册，不偷偷上传，云功能都由你决定是否开启。</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 14px; padding: 28px">
-<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 40px; font-weight: 400; letter-spacing: -0.04em; color: #C4C4C0">03</span>
-<h3 style="margin: 0; font-size: 18px; font-weight: 600">默认开源</h3>
-<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #55555C">源码、Issue 和路线图都在 GitHub 上。欢迎 Fork、修改，发布你自己的版本。</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 14px; padding: 28px; background: #111113; color: #F9F9F8">
-<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 40px; font-weight: 400; letter-spacing: -0.04em; color: #FF5A1F">04</span>
-<h3 style="margin: 0; font-size: 18px; font-weight: 600">与 AI Agent 协作</h3>
-<p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: #B4B4BA">一个与 AI 编程 Agent 并肩工作的小团队，过程全部公开，Agent 指令文件就放在仓库里。</p>
-</div>
-</div>
-</div>
-</section>
+          <div class="telemetry-pill" aria-hidden="true">
+            <span class="tp-dot"></span>
+            <span>Z.He · <span class="tp-accent">APPKIT / RUST</span> · 60 FPS</span>
+          </div>
 
-<!-- ========== FAQ ========== -->
-<section id="faq" class="of-sec" aria-labelledby="faq-title">
-<div class="of-frame mk">
-<div class="of-pad" style="display: flex; flex-direction: column; gap: 14px; padding: 64px 48px 40px; border-bottom: 1px solid #DEDEDA">
-<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #55555C">[03] 常见问题</span>
-<h2 id="faq-title" class="of-h2" style="margin: 0; font-size: 52px; line-height: 1; letter-spacing: -0.04em; font-weight: 600">常见<span style="font-family: 'Instrument Serif', 'Songti SC', 'Noto Serif SC', 'STSong', serif; font-style: normal; font-weight: 400; letter-spacing: -0.01em">问答</span></h2>
-</div>
-<div class="of-lines of-faq">
-<div class="of-q"><h3>OpenFabrica 是什么？</h3></div>
-<div class="of-a"><p>OpenFabrica 是一个开源 GitHub 组织（github.com/OpenFabrica），为创客、开发者和创作者打造原生桌面应用、开发者工具和本地优先软件。项目包括 Aster、Glimmer 微明、MailFabrica、Cortex、拾事 Shishi 和 Tidy。</p></div>
-<div class="of-q"><h3>Aster 是什么？</h3></div>
-<div class="of-a"><p>Aster 是用 Swift 和 AppKit 编写、基于 Ghostty 终端引擎的原生 macOS 终端工作区。它把终端、文件浏览器、编辑器和预览放在同一个窗口里，支持标签页、递归分屏、SSH 工作区，并能追踪 Claude Code 和 Codex 会话状态。采用 MIT 协议，需要 macOS 14 及以上版本。</p></div>
-<div class="of-q"><h3>Glimmer 微明是什么？</h3></div>
-<div class="of-a"><p>Glimmer 微明是用 Rust 编写的跨平台输入法，源自青简。可以整句输入拼音，由本地模型对候选词重新排序，并在候选旁显示你正在学习的语言的简短释义。支持 macOS、Windows 和 Linux，不上传任何数据，采用 GPL-3.0-or-later 协议。</p></div>
-<div class="of-q"><h3>这些项目支持哪些平台？</h3></div>
-<div class="of-a"><p>Aster、拾事和 Tidy 是 macOS 应用。Glimmer 支持 macOS、Windows 和 Linux。MailFabrica 是 Rust 编写的桌面邮件客户端，Cortex 同时提供 Electron 桌面端和 Next.js Web 端。</p></div>
-<div class="of-q"><h3>代码可以免费使用吗？</h3></div>
-<div class="of-a"><p>所有源码都公开在 GitHub 上。每个项目有各自的开源协议：Aster 为 MIT，Glimmer 为 GPL-3.0-or-later。具体请查看各仓库的 LICENSE 文件。</p></div>
-<div class="of-q"><h3>如何参与贡献？</h3></div>
-<div class="of-a"><p>在 GitHub 上点 Star、提 Issue 或发 Pull Request 都可以。从修正错别字到新功能，任何大小的贡献都欢迎。</p></div>
-<div class="of-q"><h3>谁在维护 OpenFabrica？</h3></div>
-<div class="of-a"><p>OpenFabrica 由 Mike 发起（X：@daveylan2，GitHub：rambocode）。他是一名工程师，在 AI SOP Lab 分享 AI 开发工具、Vibe Coding 和开源相关内容。</p></div>
-</div>
-</div>
-</section>
+          <a class="hero-sub-card sub-glimmer" href="#glimmer" aria-label="Explore Glimmer IME">
+            <img src="/images/glimmer-object.jpg" alt="Glimmer mechanical keycap block and optical prism">
+            <span class="sub-caption">
+              <b>Glimmer 微明</b>
+              <small>RUST · 离线重排输入法</small>
+            </span>
+          </a>
 
+          <a class="hero-sub-card sub-piesi" href="#tool-piesi" aria-label="Explore Piesi Archiver">
+            <img src="/images/tool-piesi.jpg" alt="Piesi modern native macOS archiver object">
+            <span class="sub-caption">
+              <b>Piesi</b>
+              <small>RUST 核心 · 原生压缩工具</small>
+            </span>
+          </a>
 
-<!-- ========== MAKER + CTA ========== -->
-<section id="maker" class="of-sec">
-<div class="of-frame mk">
-<div class="of-lines of-two">
-<div class="of-pad" style="display: flex; flex-direction: column; gap: 22px; padding: 56px 48px">
-<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #55555C">[04] 参与</span>
-<h2 class="of-h2" style="margin: 0; font-size: 52px; line-height: 1; letter-spacing: -0.04em; font-weight: 600">搬个凳子坐下。<span style="font-family: 'Instrument Serif', 'Songti SC', 'Noto Serif SC', 'STSong', serif; font-style: normal; font-weight: 400; letter-spacing: -0.01em">工坊开门了。</span></h2>
-<p style="margin: 0; max-width: 460px; font-size: 16px; line-height: 1.6; color: #55555C">点个 Star、提个 Issue、发个 Pull Request，再小的贡献也欢迎。</p>
-<div style="display: flex; flex-wrap: wrap; gap: 0">
-<a href="https://github.com/OpenFabrica" style="display: inline-flex; align-items: center; height: 52px; padding: 0 24px; background: #FF5A1F; border: 1px solid #111113; color: #111113; font-weight: 600; font-size: 15px">在 GitHub 关注</a>
-<a href="https://github.com/OpenFabrica/aster" style="display: inline-flex; align-items: center; height: 52px; padding: 0 24px; border: 1px solid #111113; border-left: none; background: #FFFFFF; font-weight: 500; font-size: 15px">试试 Aster</a>
-</div>
-</div>
-<div class="of-pad" style="display: flex; flex-direction: column; justify-content: space-between; gap: 28px; padding: 56px 40px">
-<div style="display: flex; align-items: center; gap: 16px">
-<div style="flex: none; display: flex; align-items: center; justify-content: center; width: 60px; height: 60px; background: #111113; color: #FF5A1F; font-family: 'Instrument Serif', 'Songti SC', 'Noto Serif SC', 'STSong', serif; font-style: normal; font-size: 34px">M</div>
-<div style="display: flex; flex-direction: column; gap: 2px">
-<span style="font-size: 18px; font-weight: 600">由 Mike 发起</span>
-<span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #55555C">AI SOP LAB</span>
-</div>
-</div>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #55555C">工程师，爱折腾。在 AI SOP Lab 分享 AI 开发工具、Vibe Coding 和开源。</p>
-<div style="display: flex; flex-direction: column; border: 1px solid #DEDEDA; background: #FFFFFF; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 13px">
-<a href="https://x.com/daveylan2" style="display: flex; justify-content: space-between; align-items: center; min-height: 44px; padding: 0 14px; border-bottom: 1px solid #DEDEDA"><span>X / @daveylan2</span><span aria-hidden="true">↗</span></a>
-<a href="https://github.com/rambocode" style="display: flex; justify-content: space-between; align-items: center; min-height: 44px; padding: 0 14px"><span>GitHub / rambocode</span><span aria-hidden="true">↗</span></a>
-</div>
-</div>
-</div>
-</div>
-</section>
+          <div class="stage-bottomline">
+            <span>SWIFT · RUST · GO · TYPESCRIPT</span>
+            <span>NATIVE · LOCAL-FIRST</span>
+          </div>
+        </div>
 
-</main>
-<!-- ========== FOOTER WORDMARK ========== -->
-<footer>
-<div class="of-frame" style="overflow: hidden; padding-bottom: 36px">
-<div class="of-pad" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 48px; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; color: #55555C">
-<span>© 2026 OPENFABRICA</span>
-<div style="display: flex; flex-wrap: wrap; gap: 24px">
-<a href="https://github.com/OpenFabrica" style="color: #55555C">GITHUB</a>
-<a href="https://x.com/daveylan2" style="color: #55555C">X</a>
-<a href="#projects" style="color: #55555C">项目</a>
-</div>
-</div>
-<div aria-hidden="true" style="padding: 0 24px; font-size: clamp(44px, 14vw, 176px); line-height: 0.9; font-weight: 600; letter-spacing: -0.06em; color: #111113; white-space: nowrap; text-align: center">OpenFabrica<span style="color: #FF5A1F">.</span></div>
-</div>
-</footer>
+        <div class="hero-foot">
+          <div class="hero-foot-left">
+            <span class="hero-foot-cmd">⌘ + 原生工艺</span>
+            <span>不套浏览器外壳，不强制账号，把趁手的软件做到本地硬盘里。</span>
+          </div>
+          <a href="#flagship">
+            <span>往下探索</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
 
-</div>
+    <!-- ========== 01 / FLAGSHIP SPOTLIGHT: ASTER (FOG BAND) ========== -->
+    <section id="flagship" class="flagship-fog">
+      <div class="wrap">
+        <div class="section-topline">
+          <span class="eyebrow">01 / 旗舰项目</span>
+          <span>核心原生桌面主力</span>
+        </div>
+
+        <div class="flagship-layout">
+          <div class="flagship-copy">
+            <div class="product-identity">
+              <span class="product-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M5 7l5 5-5 5" stroke="var(--accent)" stroke-width="2.1" stroke-linecap="square"></path>
+                  <path d="M12 17h7" stroke="#1b2029" stroke-width="2.1" stroke-linecap="square"></path>
+                </svg>
+              </span>
+              <h2>Aster</h2>
+              <span class="product-meta-chip">MIT · macOS 14+</span>
+            </div>
+
+            <h3>一个原生窗口，装下终端、文件与预览。</h3>
+
+            <p>纯 Swift 与 AppKit 构建、基于 Ghostty 终端引擎的原生 macOS 工作区。左边让 Claude Code 改代码，右边分一个终端跑测试，在标签页实时看见何时需要你输入。支持递归分屏与 SSH 工作区。</p>
+
+            <div class="flagship-actions">
+              <a class="button button-ink" href="https://aster.foo" target="_blank" rel="noopener noreferrer">
+                <span>访问 aster.foo</span>
+                <span class="button-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="text-link" href="https://github.com/OpenFabrica/aster" target="_blank" rel="noopener noreferrer">
+                <span>GitHub 源码</span>
+                <span class="link-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <figure class="flagship-figure">
+            <div class="figure-top">
+              <span class="figure-top-left"><i></i>PURE APPKIT · GHOSTTY ENGINE</span>
+              <div class="fog-mode-switch" role="group" aria-label="Toggle poster or interactive view">
+                <button class="fog-mode-btn" type="button" data-fog-mode="poster" aria-pressed="true">视觉主图</button>
+                <button class="fog-mode-btn" type="button" data-fog-mode="interactive" aria-pressed="false">分屏交互</button>
+              </div>
+            </div>
+
+            <div class="aster-frame">
+              <div class="aster-poster-wrap" id="aster-poster-view">
+                <img src="/images/aster-fog-hero.jpg" alt="Aster luminous floating frosted-glass recursive split workspace">
+                <span class="poster-overlay-pill">
+                  <i class="poster-overlay-dot" aria-hidden="true"></i>
+                  <span>Aster · Recursive Splits · Claude Code &amp; Codex Ready</span>
+                </span>
+              </div>
+
+              <div class="aster-daylight-ui" id="aster-interactive-view" hidden>
+                <div class="ad-bar">
+                  <div class="ad-tabs" role="tablist">
+                    <button class="ad-tab" role="tab" type="button" data-tab="splits" aria-selected="true">01 递归分屏</button>
+                    <button class="ad-tab" role="tab" type="button" data-tab="agents" aria-selected="false">02 Agent 状态</button>
+                    <button class="ad-tab" role="tab" type="button" data-tab="ssh" aria-selected="false">03 SSH 工作区</button>
+                  </div>
+                  <span style="color: var(--fog-subtle)">AppKit · Light</span>
+                </div>
+
+                <div class="ad-body" data-aster-view="splits">
+                  <div class="ad-pane">
+                    <span style="font-size:10px;color:var(--fog-subtle)">PANE A · zsh (libghostty)</span>
+                    <span><b style="color:var(--accent-ink-light)">❯</b> swift build -c release</span>
+                    <span style="color:#137a4b">✓ Build complete (1.42s)</span>
+                    <span style="color:var(--blue-ink-light)">RSS 38.4 MB · Pure AppKit</span>
+                  </div>
+                  <div class="ad-pane">
+                    <span style="font-size:10px;color:var(--fog-subtle)">PANE B · SplitTree.swift</span>
+                    <span style="color:#137a4b">+ func split(_ axis: Axis)</span>
+                    <span style="color:#137a4b">+   focus(newTerminalNode())</span>
+                    <span style="color:var(--fog-subtle)">横向 / 纵向无限递归分屏</span>
+                  </div>
+                </div>
+
+                <div class="ad-body" data-aster-view="agents" hidden>
+                  <div class="ad-pane">
+                    <span style="font-size:10px;color:var(--accent-ink-light)">CLAUDE CODE · ACTIVE</span>
+                    <span>refactor/split-layout</span>
+                    <span style="color:#137a4b">✓ swift test (48/48 passed)</span>
+                    <span style="color:var(--fog-subtle)">标签页实时提示等待输入</span>
+                  </div>
+                  <div class="ad-pane">
+                    <span style="font-size:10px;color:var(--blue-ink-light)">CODEX · BACKGROUND</span>
+                    <span>chore/ssh-reconnect</span>
+                    <span style="color:var(--fog-subtle)">Running integration checks…</span>
+                  </div>
+                </div>
+
+                <div class="ad-body" data-aster-view="ssh" hidden>
+                  <div class="ad-pane">
+                    <span style="font-size:10px;color:var(--fog-subtle)">SSH · prod-builder</span>
+                    <span><b style="color:var(--accent-ink-light)">❯</b> ssh prod-builder</span>
+                    <span style="color:#137a4b">● Connected · 18ms</span>
+                    <span style="color:var(--blue-ink-light)">3 tabs &amp; remote tree restored</span>
+                  </div>
+                  <div class="ad-pane">
+                    <span style="font-size:10px;color:var(--fog-subtle)">SAVED WORKSPACES</span>
+                    <span>▸ local · ~/openfabrica</span>
+                    <span style="color:var(--accent-ink-light)">▸ ssh · prod-builder</span>
+                    <span style="color:var(--fog-subtle)">▸ ssh · gpu-box-02</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <figcaption class="figure-bottom">
+              <span>Aster · 原生 macOS 终端工作区（Apple 芯片 Mac）</span>
+              <span>ONE WINDOW · TERMINAL, FILES &amp; AGENTS</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="fog-specs">
+          <div><b>01</b><span>纯 Swift + AppKit 构建，基于 Ghostty 引擎</span></div>
+          <div><b>02</b><span>终端、文件树、编辑器与预览同窗递归分屏</span></div>
+          <div><b>03</b><span>SSH 工作区 + Claude Code / Codex 会话状态</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 01B / SUB-FLAGSHIP: GLIMMER (AUTHENTIC glimmerinput.app IME WIDGET) ========== -->
+    <section id="glimmer" class="subflagship-section">
+      <div class="wrap">
+        <div class="subflagship-card">
+          <div class="subflagship-copy">
+            <p class="eyebrow" style="color: var(--accent)">CROSS-PLATFORM / LOCAL-FIRST IME</p>
+
+            <div class="subflagship-head">
+              <h3>Glimmer<span class="cn-sub">微明</span></h3>
+              <span class="outline-badge">GPL-3.0</span>
+            </div>
+
+            <h4>输入的不只是文字。</h4>
+
+            <p>微明是一个用 Rust 写的拼音输入法，整句输入，候选由本机小模型重排。打字时，候选词旁多一条你正在学的语言的译词，不打断，不弹题。生词标橙，看熟自动变灰。</p>
+
+            <div class="subflagship-gold-meta">全在本机<span>·</span>一次一种语言<span>·</span>越用越顺<span>·</span>macOS / Windows / Linux</div>
+
+            <div class="subflagship-actions">
+              <a class="button button-accent" href="https://glimmerinput.app" target="_blank" rel="noopener noreferrer">
+                <span>访问 glimmerinput.app</span>
+                <span class="button-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="quiet-link" href="https://github.com/OpenFabrica/glimmer" target="_blank" rel="noopener noreferrer">GitHub 源码 ↗</a>
+            </div>
+          </div>
+
+          <div class="glimmer-authentic-stage" aria-label="Glimmer vertical candidate window live demo">
+            <div class="glimmer-stage-controls">
+              <div class="glimmer-mode-pills" role="group" aria-label="Glimmer demo modes">
+                <button class="glimmer-pill-btn" type="button" data-glimmer-mode="auto" aria-pressed="true">自动打字 · wei'm</button>
+                <button class="glimmer-pill-btn" type="button" data-glimmer-mode="kaifa-en" aria-pressed="false">kai'fa · 学英语</button>
+                <button class="glimmer-pill-btn" type="button" data-glimmer-mode="kaifa-ja" aria-pressed="false">kai'fa · 学日语</button>
+              </div>
+              <span class="glimmer-hint-note">橙色为生词 · 点击候选可上屏</span>
+            </div>
+
+            <div class="glimmer-demo-wrap">
+              <div class="glimmer-editor">
+                <p>输入的时候，顺便多认识一个词。</p>
+                <p>
+                  <span id="glimmer-prefix">你好，</span><span id="glimmer-committed"></span><span class="glimmer-preedit-inline" id="glimmer-inline-preedit">wei'm</span><i class="glimmer-caret" aria-hidden="true"></i>
+                </p>
+              </div>
+
+              <div class="glimmer-cand-panel" id="glimmer-cand-panel">
+                <div class="glimmer-cand-preedit">
+                  <span id="glimmer-panel-preedit">wei'm</span>
+                  <i class="glimmer-cand-bar" aria-hidden="true"></i>
+                </div>
+                <div class="glimmer-cand-grid" id="glimmer-cand-grid"></div>
+                <div class="glimmer-cand-pager" id="glimmer-cand-pager">1/30</div>
+              </div>
+            </div>
+
+            <svg class="glimmer-mountains" viewBox="0 0 600 150" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0 150 L0 108 Q85 68 175 96 T360 82 T510 105 L600 84 L600 150 Z" fill="#e5e1d7"></path>
+              <path d="M0 150 L0 124 Q110 92 230 118 T450 98 T600 116 L600 150 Z" fill="#dcd7cc" opacity="0.72"></path>
+              <path d="M510 42 Q516 37 522 42 Q528 37 534 42" fill="none" stroke="#c3bcb0" stroke-width="1.4" stroke-linecap="round"></path>
+              <path d="M542 49 Q547 45 552 49 Q557 45 562 49" fill="none" stroke="#c3bcb0" stroke-width="1.2" stroke-linecap="round"></path>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 02 / FEATURED TOOLS EDITORIAL SHOWCASE ========== -->
+    <section id="tools" class="tools-showcase">
+      <div class="wrap">
+        <div class="section-topline">
+          <span class="eyebrow">02 / 实用工具</span>
+          <span>四款每天都用得上的原生主力</span>
+        </div>
+
+        <div class="section-heading">
+          <h2>把顺手的工具，<br>一件件打磨出来<span class="accent">。</span></h2>
+          <p>从团队 Agent 协同、原生压缩解压、多账号桌面邮箱，到 Mac 与 iPhone 的加密局域网直传——每一件都为解决真实高频痛点而生。</p>
+        </div>
+
+        <div class="tool-rows">
+          <!-- 01 Cortex -->
+          <article id="tool-cortex" class="tool-row">
+            <a class="tool-visual" href="https://github.com/rambocode/cortex-work" target="_blank" rel="noopener noreferrer" aria-label="Explore Cortex">
+              <img src="/images/tool-cortex.jpg" alt="Cortex team and AI agent desktop workspace visual">
+              <span class="tool-visual-corner" aria-hidden="true">↗</span>
+            </a>
+
+            <div class="tool-body">
+              <div class="tool-index-row">
+                <span class="tool-big-num">01</span>
+                <span class="tool-cat-label">/ AGENT WORKSPACE</span>
+              </div>
+              <div class="tool-title-group">
+                <h3>Cortex</h3>
+                <span class="tool-stack-pill">TypeScript · Electron + Next.js</span>
+                <span class="tool-stack-pill tool-stack-moving">→ 即将迁入组织</span>
+              </div>
+              <p class="tool-desc">面向团队与 AI Agent 并肩协作的桌面工作台。Electron 桌面客户端与 Next.js Web 端共享同一套 TypeScript monorepo 架构，让成员与多个 Agent 在统一工作区分配任务、审阅进度与同步上下文。</p>
+              <div class="tool-highlights">
+                <div><span class="tool-hl-dot">01</span><span>Electron 桌面端与 Next.js Web 端同仓构建，体验一致</span></div>
+                <div><span class="tool-hl-dot">02</span><span>分层核心架构（core / ui / views），React Query + Zustand 清晰解耦</span></div>
+                <div><span class="tool-hl-dot">03</span><span>围绕多 Agent 团队协作流打磨，开箱支持桌面与浏览器双入口</span></div>
+              </div>
+              <div class="tool-links">
+                <a class="tool-primary-link" href="https://github.com/rambocode/cortex-work" target="_blank" rel="noopener noreferrer">
+                  <span>查看 Cortex 源码</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 Piesi -->
+          <article id="tool-piesi" class="tool-row">
+            <a class="tool-visual" href="https://github.com/OpenFabrica/piesi" target="_blank" rel="noopener noreferrer" aria-label="Explore Piesi">
+              <img src="/images/tool-piesi.jpg" alt="Piesi modern native macOS archiver visual">
+              <span class="tool-visual-corner" aria-hidden="true">↗</span>
+            </a>
+
+            <div class="tool-body">
+              <div class="tool-index-row">
+                <span class="tool-big-num">02</span>
+                <span class="tool-cat-label">/ NATIVE ARCHIVER</span>
+              </div>
+              <div class="tool-title-group">
+                <h3>Piesi</h3>
+                <span class="tool-stack-pill">Rust 核心 · macOS + CLI</span>
+                <span class="tool-stack-pill">MIT / Apache-2.0</span>
+              </div>
+              <p class="tool-desc">默认干净、中文不乱码、能像 Finder 一样直接浏览压缩包的现代原生 Mac 压缩工具。采用跨平台 Rust 核心引擎，解决 Windows GBK 乱码与 __MACOSX 垃圾文件痛点，同时为 Windows / Linux 提供独立命令行版本。</p>
+              <div class="tool-highlights">
+                <div><span class="tool-hl-dot">01</span><span>自动识别 Windows GBK 中文文件名编码，彻底告别乱码</span></div>
+                <div><span class="tool-hl-dot">02</span><span>Finder 右键菜单与空格 Quick Look 不解压预览压缩包目录树</span></div>
+                <div><span class="tool-hl-dot">03</span><span>智能跳过 __MACOSX / .DS_Store，支持 AES-256 加密与多线程 7z / zip</span></div>
+              </div>
+              <div class="tool-links">
+                <a class="tool-primary-link" href="https://github.com/OpenFabrica/piesi" target="_blank" rel="noopener noreferrer">
+                  <span>查看 Piesi 仓库</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a class="quiet-link" href="https://github.com/OpenFabrica/piesi/releases" target="_blank" rel="noopener noreferrer">下载 CLI / Mac 版 ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 MailFabrica -->
+          <article id="tool-mailfabrica" class="tool-row">
+            <a class="tool-visual" href="https://github.com/OpenFabrica/mailfabrica" target="_blank" rel="noopener noreferrer" aria-label="Explore MailFabrica">
+              <img src="/images/tool-mailfabrica.jpg" alt="MailFabrica compact three-pane desktop email client visual">
+              <span class="tool-visual-corner" aria-hidden="true">↗</span>
+            </a>
+
+            <div class="tool-body">
+              <div class="tool-index-row">
+                <span class="tool-big-num">03</span>
+                <span class="tool-cat-label">/ DESKTOP MAIL</span>
+              </div>
+              <div class="tool-title-group">
+                <h3>MailFabrica</h3>
+                <span class="tool-stack-pill">Go · Wails v3</span>
+                <span class="tool-stack-pill">CLI + MCP</span>
+              </div>
+              <p class="tool-desc">基于 Go 与 Wails v3 构建的高速桌面邮件客户端，致敬 Foxmail 的紧凑三栏高效布局。支持多账号 IMAP/SMTP、主题会话分组与往来邮件历史，并原生提供 AI 助手、命令行工具与 MCP 协议接入。</p>
+              <div class="tool-highlights">
+                <div><span class="tool-hl-dot">01</span><span>内置 QQ、网易、Gmail、iCloud 及企业邮箱预设，增量 UID 离线缓存</span></div>
+                <div><span class="tool-hl-dot">02</span><span>统一收件箱 / 未读 / 发票视图，按主题归组与一键查看全部往来邮件</span></div>
+                <div><span class="tool-hl-dot">03</span><span>原生配备 AI 助手、CLI 与 MCP 接口，可直接融入你的 Agent 工作流</span></div>
+              </div>
+              <div class="tool-links">
+                <a class="tool-primary-link" href="https://github.com/OpenFabrica/mailfabrica" target="_blank" rel="noopener noreferrer">
+                  <span>探索 MailFabrica</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a class="quiet-link" href="https://github.com/OpenFabrica/mailfabrica/releases/latest" target="_blank" rel="noopener noreferrer">下载最新版本 ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 Tandem -->
+          <article id="tool-tandem" class="tool-row">
+            <a class="tool-visual" href="https://github.com/rambocode/tandem" target="_blank" rel="noopener noreferrer" aria-label="Explore Tandem">
+              <img src="/images/tool-tandem.jpg" alt="Tandem Mac to iPhone encrypted local LAN bridge visual">
+              <span class="tool-visual-corner" aria-hidden="true">↗</span>
+            </a>
+
+            <div class="tool-body">
+              <div class="tool-index-row">
+                <span class="tool-big-num">04</span>
+                <span class="tool-cat-label">/ MAC ↔ IPHONE</span>
+              </div>
+              <div class="tool-title-group">
+                <h3>Tandem</h3>
+                <span class="tool-stack-pill">macOS + iOS · 局域网直传</span>
+                <span class="tool-stack-pill tool-stack-moving">→ 即将迁入组织</span>
+              </div>
+              <p class="tool-desc">面向 Mac 与 iPhone 的剪贴板、截图与录屏工具。把 Mac 上的文字、链接、代码片段、截图与文件通过加密局域网直达 iPhone，不经过任何云端服务器，也无需注册账号。</p>
+              <div class="tool-highlights">
+                <div><span class="tool-hl-dot">01</span><span>端到端加密局域网点对点直传，剪贴板与文件毫秒同步到手机</span></div>
+                <div><span class="tool-hl-dot">02</span><span>一站式集成截图、文字 OCR 识别、高清录屏与图片快速标注编辑</span></div>
+                <div><span class="tool-hl-dot">03</span><span>无账号、无云端中转、无隐私上传，数据始终只在你的设备之间流动</span></div>
+              </div>
+              <div class="tool-links">
+                <a class="tool-primary-link" href="https://github.com/rambocode/tandem" target="_blank" rel="noopener noreferrer">
+                  <span>了解 Tandem</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 03 / ALL REPOS MATRIX ========== -->
+    <section id="matrix" class="matrix-section">
+      <div class="wrap">
+        <div class="section-topline">
+          <span class="eyebrow">03 / 全部仓库</span>
+          <a class="quiet-link" href="https://github.com/OpenFabrica" target="_blank" rel="noopener noreferrer">查看全部仓库 ↗</a>
+        </div>
+
+        <div class="section-heading">
+          <h2>工坊全量索引<span class="accent">。</span></h2>
+          <p>按平台与技术方向快速筛选 OpenFabrica 组织下的全部开源项目、即将迁入的个人仓库与早期探索。</p>
+        </div>
+
+        <div class="matrix-directory">
+          <div class="matrix-toolbar">
+            <div class="filter-tabs" role="group" aria-label="Filter projects">
+              <button class="filter-btn" type="button" data-filter="all" aria-pressed="true"><span>全部</span> <small>10</small></button>
+              <button class="filter-btn" type="button" data-filter="macos" aria-pressed="false"><span>macOS 原生</span> <small>05</small></button>
+              <button class="filter-btn" type="button" data-filter="rust" aria-pressed="false"><span>Rust 与跨平台</span> <small>05</small></button>
+              <button class="filter-btn" type="button" data-filter="agent" aria-pressed="false"><span>AI 协作</span> <small>03</small></button>
+            </div>
+            <span class="matrix-count" id="matrix-count">共 10 个开源项目</span>
+          </div>
+
+          <div class="matrix-grid" id="matrix-grid" data-cols="3">
+            <a class="matrix-card" data-cat="macos agent" data-accent-glyph="true" href="https://github.com/OpenFabrica/aster" target="_blank" rel="noopener noreferrer">
+              <div class="card-meta"><span>01 / 终端工作区</span><span class="card-glyph" aria-hidden="true">⌘</span></div>
+              <div class="card-title-row"><h3>Aster</h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+              <p class="card-desc">原生 macOS 工作区，终端、文件与预览同窗集成。纯 AppKit + Ghostty 引擎，支持递归分屏、SSH 与 Claude Code / Codex 会话追踪。</p>
+              <div class="card-tags"><span class="tag">Swift · AppKit</span><span class="tag">aster.foo</span><span class="tag">MIT</span></div>
+            </a>
+
+            <a class="matrix-card" data-cat="rust" data-accent-glyph="true" href="https://github.com/OpenFabrica/glimmer" target="_blank" rel="noopener noreferrer">
+              <div class="card-meta"><span>02 / 跨平台输入法</span><span class="card-glyph" aria-hidden="true">✦</span></div>
+              <div class="card-title-row"><h3>Glimmer<span class="sub-cn">微明</span></h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+              <p class="card-desc">Rust 编写的跨平台拼音与五笔输入法。停手 0.1 秒整句纠错重排，候选旁附带外语释义，零上传免账号。</p>
+              <div class="card-tags"><span class="tag">Rust</span><span class="tag">glimmerinput.app</span><span class="tag">GPL-3.0</span></div>
+            </a>
+
+            <a class="matrix-card" data-cat="rust agent" href="https://github.com/OpenFabrica/mailfabrica" target="_blank" rel="noopener noreferrer">
+              <div class="card-meta"><span>03 / 邮件客户端</span><span class="card-glyph" aria-hidden="true">▣</span></div>
+              <div class="card-title-row"><h3>MailFabrica</h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+              <p class="card-desc">Go + Wails v3 打造的高速桌面邮件客户端，Foxmail 式紧凑三栏布局，支持多账号、AI 助手、CLI 与 MCP。</p>
+              <div class="card-tags"><span class="tag">Go · Wails v3</span><span class="tag">CLI + MCP</span></div>
+            </a>
+
+            <a class="matrix-card" data-cat="macos rust" href="https://github.com/OpenFabrica/piesi" target="_blank" rel="noopener noreferrer">
+              <div class="card-meta"><span>04 / 压缩解压</span><span class="card-glyph" aria-hidden="true">◈</span></div>
+              <div class="card-title-row"><h3>Piesi</h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+              <p class="card-desc">默认干净、GBK 中文不乱码、支持 Quick Look 的现代原生 Mac 压缩工具，Rust 核心并提供跨平台 CLI。</p>
+              <div class="card-tags"><span class="tag">Rust 核心</span><span class="tag">macOS + CLI</span><span class="tag">MIT / Apache-2.0</span></div>
+            </a>
+
+            <a class="matrix-card" data-cat="agent" href="https://github.com/rambocode/cortex-work" target="_blank" rel="noopener noreferrer">
+              <div class="card-meta"><span>05 / 团队协作台</span><span class="card-glyph" aria-hidden="true">⋈</span></div>
+              <div class="card-title-row"><h3>Cortex</h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+              <p class="card-desc">团队与 AI Agent 协同工作的桌面工作台。Electron 桌面端与 Next.js Web 端出自同一个 TypeScript monorepo。</p>
+              <div class="card-tags"><span class="tag">TypeScript</span><span class="tag">桌面 + Web</span><span class="tag tag-moving">→ 即将迁入组织</span></div>
+            </a>
+
+            <a class="matrix-card" data-cat="macos" href="https://github.com/rambocode/tandem" target="_blank" rel="noopener noreferrer">
+              <div class="card-meta"><span>06 / 跨端直传</span><span class="card-glyph" aria-hidden="true">≋</span></div>
+              <div class="card-title-row"><h3>Tandem</h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+              <p class="card-desc">Mac 与 iPhone 剪贴板、截图与录屏工具，加密局域网直传，内置 OCR 与标注，无账号无云端。</p>
+              <div class="card-tags"><span class="tag">Mac + iPhone</span><span class="tag">局域网直传</span><span class="tag tag-moving">→ 即将迁入组织</span></div>
+            </a>
+
+            <a class="matrix-card" data-cat="macos" href="https://github.com/rambocode/Shishi" target="_blank" rel="noopener noreferrer">
+              <div class="card-meta"><span>07 / 本地待办</span><span class="card-glyph" aria-hidden="true">✓</span></div>
+              <div class="card-title-row"><h3>Shishi<span class="sub-cn">拾事</span></h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+              <p class="card-desc">纯 AppKit 构建的 macOS 本地待办应用。支持区域、项目与快速录入，可直接从 Things 3 导入已有任务。</p>
+              <div class="card-tags"><span class="tag">Swift · AppKit</span><span class="tag">macOS</span><span class="tag tag-moving">→ 即将迁入组织</span></div>
+            </a>
+
+            <a class="matrix-card" data-cat="macos" href="https://github.com/rambocode/tidy" target="_blank" rel="noopener noreferrer">
+              <div class="card-meta"><span>08 / 磁盘清理</span><span class="card-glyph" aria-hidden="true">◎</span></div>
+              <div class="card-title-row"><h3>Tidy</h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+              <p class="card-desc">macOS 磁盘清理工具，找出缓存、Xcode 残留与遗忘下载；删除前先清晰列出全部内容，安全可控。</p>
+              <div class="card-tags"><span class="tag">macOS</span><span class="tag">本地工具</span><span class="tag tag-moving">→ 即将迁入组织</span></div>
+            </a>
+
+            <a class="matrix-card" data-cat="rust" href="https://github.com/OpenFabrica/gridfabrica" target="_blank" rel="noopener noreferrer">
+              <div class="card-meta"><span>09 / 电子表格</span><span class="card-glyph" aria-hidden="true">⊞</span></div>
+              <div class="card-title-row"><h3>gridfabrica</h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+              <p class="card-desc">纯 Rust 打造的电子表格引擎与应用，桌面端与网页端都能流畅运行，在 GitHub 公开演进。</p>
+              <div class="card-tags"><span class="tag">Rust</span><span class="tag">桌面 + Web</span><span class="tag tag-early">早期阶段</span></div>
+            </a>
+
+            <a class="matrix-card" data-cat="rust" href="https://github.com/OpenFabrica/wordfabrica" target="_blank" rel="noopener noreferrer">
+              <div class="card-meta"><span>10 / 文字处理</span><span class="card-glyph" aria-hidden="true">⌑</span></div>
+              <div class="card-title-row"><h3>wordfabrica</h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+              <p class="card-desc">纯 Rust 编写的轻量本地文字处理软件，原生读写 .docx 文档，持续公开打磨中。</p>
+              <div class="card-tags"><span class="tag">Rust</span><span class="tag">.docx</span><span class="tag tag-early">早期阶段</span></div>
+            </a>
+          </div>
+        </div>
+
+        <div class="matrix-footer">
+          <span>每个项目均有公开源码、协议说明与持续提交记录。</span>
+          <span class="matrix-footer-mono">SWIFT · APPKIT · RUST · GO · TYPESCRIPT · ZIG</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 04 / PRINCIPLES (WARM PAPER BAND) ========== -->
+    <section id="principles" class="paper-section">
+      <div class="wrap">
+        <div class="section-topline">
+          <span class="eyebrow">04 / 工坊理念</span>
+          <span>我们怎么在这里做东西</span>
+        </div>
+
+        <div class="section-heading">
+          <h2>做成好工具。<br>也守住原则<span class="accent">。</span></h2>
+          <p>悬停或点击右侧任意条目，查看 OpenFabrica 在原生架构、本地隐私、默认开源与 AI 协作上的四条底线。</p>
+        </div>
+
+        <div class="principles-layout">
+          <div class="field-card" aria-live="polite">
+            <div class="field-card-top">
+              <span>WORKSHOP FIELD NOTES</span>
+              <span id="field-index">01 / 04</span>
+            </div>
+
+            <div class="field-photo-frame">
+              <img src="/images/principles-diorama.jpg" alt="OpenFabrica handcrafted basswood and vermilion-loom miniature workbench">
+            </div>
+
+            <div class="field-spec-strip">
+              <span class="field-card-caption" id="field-caption">应用就该像本地应用，而不是套了壳的浏览器。</span>
+              <span class="field-spec-tag" id="field-tag">APPKIT · RUST · GO</span>
+            </div>
+
+            <span class="field-card-cross" aria-hidden="true">+</span>
+          </div>
+
+          <div class="principles-list">
+            <button class="principle-item is-active" type="button" data-principle-idx="0" aria-pressed="true">
+              <span class="principle-num">01</span>
+              <span class="principle-body">
+                <h3>原生优先</h3>
+                <p>Mac 上用 AppKit，关键处用 Rust 与 Go。应用就该像本地应用，而不是套了壳的浏览器。</p>
+              </span>
+              <span class="principle-arrow" aria-hidden="true">↗</span>
+            </button>
+
+            <button class="principle-item" type="button" data-principle-idx="1" aria-pressed="false">
+              <span class="principle-num">02</span>
+              <span class="principle-body">
+                <h3>本地优先</h3>
+                <p>数据留在你自己的硬盘上。不强制注册，不偷偷上传，云功能都由你决定是否开启。</p>
+              </span>
+              <span class="principle-arrow" aria-hidden="true">↗</span>
+            </button>
+
+            <button class="principle-item" type="button" data-principle-idx="2" aria-pressed="false">
+              <span class="principle-num">03</span>
+              <span class="principle-body">
+                <h3>默认开源</h3>
+                <p>源码、Issue 和路线图都在 GitHub 上。欢迎 Fork、修改，发布你自己的版本。</p>
+              </span>
+              <span class="principle-arrow" aria-hidden="true">↗</span>
+            </button>
+
+            <button class="principle-item" type="button" data-principle-idx="3" aria-pressed="false">
+              <span class="principle-num">04</span>
+              <span class="principle-body">
+                <h3>与 AI Agent 协作</h3>
+                <p>与 AI 编程 Agent 并肩打磨每一行代码，过程全部公开，Agent 指令文件直接随仓库发布。</p>
+              </span>
+              <span class="principle-arrow" aria-hidden="true">↗</span>
+            </button>
+
+            <a class="principles-all-link" href="https://github.com/OpenFabrica" target="_blank" rel="noopener noreferrer">
+              <span>在 GitHub 浏览全部项目源码与 AGENTS.md</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 05 / FAQ ACCORDION (WARM PAPER CONTINUATION) ========== -->
+    <section id="faq" class="faq-paper-section" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-topline">
+          <span class="eyebrow">05 / 常见问题</span>
+          <span>项目定位、平台支持与开源协议</span>
+        </div>
+
+        <div class="section-heading">
+          <h2 id="faq-title">常见问答<span class="accent">。</span></h2>
+          <p>关于 OpenFabrica 的一切基础说明，有更多想法欢迎直接在 GitHub 开 Issue 讨论。</p>
+        </div>
+
+        <div class="faq-controls">
+          <button id="faq-toggle-all" class="faq-toggle-all" type="button">展开全部</button>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item" data-open="true">
+            <button class="faq-trigger" type="button" aria-expanded="true">
+              <span class="faq-num">01</span>
+              <span class="faq-q-text">OpenFabrica 是什么？</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">OpenFabrica 是一个开源 GitHub 组织（github.com/OpenFabrica），为创客、开发者和创作者打造原生桌面应用、开发者工具和本地优先软件。项目包括 Aster、Glimmer 微明、Cortex、Piesi、MailFabrica、Tandem、拾事 Shishi、Tidy、gridfabrica 与 wordfabrica。</div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-num">02</span>
+              <span class="faq-q-text">Aster 是什么？</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>Aster 是用 Swift 和 AppKit 编写、基于 Ghostty 终端引擎的原生 macOS 终端工作区。它把终端、文件浏览器、编辑器和预览放在同一个窗口里，支持标签页、递归分屏、SSH 工作区，并能追踪 Claude Code 和 Codex 会话状态。采用 MIT 协议，需要 macOS 14 及以上版本。</div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-num">03</span>
+              <span class="faq-q-text">Glimmer 微明是什么？</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>Glimmer 微明是用 Rust 编写的跨平台输入法，源自青简。可以整句输入拼音，由本地模型对候选词重新排序，并在候选旁显示你正在学习的语言的简短释义。支持 macOS、Windows 和 Linux，不上传任何数据，采用 GPL-3.0-or-later 协议。</div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-num">04</span>
+              <span class="faq-q-text">这些项目支持哪些平台？</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>Aster、Piesi、拾事和 Tidy 是 macOS 应用（Piesi 同时提供 Windows / Linux CLI）。Tandem 通过加密局域网连接 macOS 与 iOS。Glimmer、MailFabrica、gridfabrica 和 wordfabrica 支持跨平台桌面端，Cortex 同时提供 Electron 桌面端和 Next.js Web 端。</div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-num">05</span>
+              <span class="faq-q-text">代码可以免费使用吗？</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>所有源码都公开在 GitHub 上。每个项目有各自的开源协议：Aster 为 MIT，Piesi 为 MIT / Apache-2.0，Glimmer 为 GPL-3.0-or-later。具体请查看各仓库的 LICENSE 文件。</div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-num">06</span>
+              <span class="faq-q-text">如何参与贡献？</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>在 GitHub 上点 Star、提 Issue 或发 Pull Request 都可以。从修正错别字到新功能，任何大小的贡献都欢迎。</div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-num">07</span>
+              <span class="faq-q-text">谁在维护 OpenFabrica？</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>OpenFabrica 由 Z.He 发起（X：@daveylan2，GitHub：rambocode）。他是一名工程师，在 AI SOP Lab 分享 AI 开发工具、Vibe Coding 和开源相关内容。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 06 / ABOUT Z.He & OPENFABRICA ORG PANEL ========== -->
+    <section id="about" class="about-section">
+      <div class="wrap">
+        <div class="section-topline">
+          <span class="eyebrow">06 / 关于与参与</span>
+          <span>搬个凳子坐下，工坊开门了</span>
+        </div>
+
+        <div class="about-layout">
+          <h2 class="about-giant">
+            Hello,<br>
+            I'm <span class="about-name-wrap">Z.He<span class="accent">.</span>
+              <svg class="about-underline" viewBox="0 0 220 14" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M2 10.5C58 3.5 144 2.5 218 8.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"></path>
+              </svg>
+            </span>
+          </h2>
+
+          <div class="about-copy">
+            <h3>一个顺手的工具，值得用原生代码亲手打磨。</h3>
+            <p>我是 Z.He，工程师、爱折腾的创造者，OpenFabrica 开源工坊的发起人。平时在 AI SOP Lab 分享 AI 开发工具、Vibe Coding 与开源实践。</p>
+            <p>这里放的不只是成品应用，也是和 AI Agent 并肩造软件的公开现场。欢迎下载试用、提 Issue，或者直接 Fork 接着做。</p>
+
+            <div class="personal-links">
+              <a href="https://x.com/daveylan2" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
+                </svg>
+                <span class="pl-text">
+                  <strong>@daveylan2</strong>
+                  <small>AI SOP Lab · 开发日常与开源</small>
+                </span>
+                <span class="pl-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <a href="https://github.com/rambocode" target="_blank" rel="noopener noreferrer">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"></path>
+                </svg>
+                <span class="pl-text">
+                  <strong>rambocode</strong>
+                  <small>个人仓库与持续提交</small>
+                </span>
+                <span class="pl-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <a class="join-banner" href="https://github.com/OpenFabrica" target="_blank" rel="noopener noreferrer">
+              <span>
+                <span class="join-banner-eyebrow">JOIN THE WORKSHOP</span>
+                <span style="font-size: 14px">点个 Star、提个 Issue、发个 Pull Request，再小的贡献也欢迎。</span>
+              </span>
+              <span aria-hidden="true" style="font-size: 18px; color: var(--accent)">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="org-panel">
+          <div class="org-id">
+            <p class="eyebrow">开源工坊</p>
+            <div class="org-title-row">
+              <svg width="42" height="42" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="0.5" y="0.5" width="23" height="23" fill="#0b0c10" stroke="#3c404e"></rect>
+                <path d="M5.5 8.5h13M5.5 12h13M5.5 15.5h13" stroke="#f2f1ec" stroke-width="1.4" stroke-linecap="square"></path>
+                <path d="M9.5 5.5v13M14.5 5.5v13" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="square"></path>
+              </svg>
+              <h2>OpenFabrica</h2>
+            </div>
+            <p>为创造者打造的开源软件工坊。<br>原生优先，本地优先，每一行代码公开。</p>
+          </div>
+
+          <div class="org-doors">
+            <a href="https://github.com/OpenFabrica" target="_blank" rel="noopener noreferrer">
+              <span class="org-door-label">GitHub 开源组织</span>
+              <strong>OpenFabrica <span aria-hidden="true">↗</span></strong>
+              <span class="org-door-sub">github.com/OpenFabrica</span>
+            </a>
+
+            <a href="https://aster.foo" target="_blank" rel="noopener noreferrer">
+              <span class="org-door-label">从旗舰开始体验</span>
+              <strong><span>试试 Aster</span> <span aria-hidden="true">↗</span></strong>
+              <span class="org-door-sub">aster.foo · Pure AppKit · MIT</span>
+            </a>
+          </div>
+
+          <div class="org-more">
+            <span>工坊里的探索项目</span>
+            <a href="#tool-piesi">Piesi <small>原生压缩 ↗</small></a>
+            <a href="#tool-tandem">Tandem <small>局域网直传 ↗</small></a>
+            <a href="https://github.com/OpenFabrica/gridfabrica" target="_blank" rel="noopener noreferrer">gridfabrica <small>Rust 表格 ↗</small></a>
+            <a href="https://github.com/OpenFabrica/wordfabrica" target="_blank" rel="noopener noreferrer">wordfabrica <small>Rust 文档 ↗</small></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wordmark-band" aria-hidden="true">
+      <div class="wrap wordmark-row">
+        <div class="giant-wordmark">OPENFABRICA</div>
+        <div class="wordmark-badge" title="OpenFabrica">❯_</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap">
+        <strong style="color: var(--white); font-size: 14px; letter-spacing: -0.02em">OpenFabrica<span class="accent">.</span></strong>
+        <span>© 2026 OpenFabrica · 为创造者造工具，每一行都公开</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="#flagship">旗舰项目</a>
+        <a href="#tools">实用工具</a>
+        <a href="#matrix">全部仓库</a>
+        <a href="#principles">理念</a>
+        <a href="#faq">常见问题</a>
+        <a href="https://github.com/OpenFabrica" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://x.com/daveylan2" target="_blank" rel="noopener noreferrer">X</a>
+        <a href="#top">回到顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== ⌘K QUICK LAUNCHER ========== -->
+  <div id="cmdk-backdrop" class="cmdk-backdrop" hidden>
+    <div class="cmdk-dialog" role="dialog" aria-modal="true" aria-label="OpenFabrica Quick Launcher">
+      <div class="cmdk-input-row">
+        <span style="font: 14px var(--mono); color: var(--accent)">❯</span>
+        <input id="cmdk-input" class="cmdk-input" type="text" placeholder="搜索项目（Aster / Glimmer / Cortex / Piesi / MailFabrica / Tandem）…" autocomplete="off">
+        <button id="cmdk-close" class="cmdk-esc" type="button">ESC</button>
+      </div>
+      <div class="cmdk-list" id="cmdk-list">
+        <div class="cmdk-group-label">旗舰与实用工具</div>
+        <button class="cmdk-item" type="button" data-cmdk-action="url" data-cmdk-val="https://aster.foo" data-cmdk-kw="aster terminal macos swift appkit ghostty">
+          <span>Aster — 原生 macOS 终端工作区</span><span class="cmdk-item-meta">aster.foo ↗</span>
+        </button>
+        <button class="cmdk-item" type="button" data-cmdk-action="url" data-cmdk-val="https://glimmerinput.app" data-cmdk-kw="glimmer 微明 ime pinyin wubi rust">
+          <span>Glimmer 微明 — 跨平台本地重排输入法</span><span class="cmdk-item-meta">glimmerinput.app ↗</span>
+        </button>
+        <button class="cmdk-item" type="button" data-cmdk-action="anchor" data-cmdk-val="#tool-cortex" data-cmdk-kw="cortex agent team electron nextjs">
+          <span>Cortex — 团队与 AI Agent 协同工作台</span><span class="cmdk-item-meta">#tool-cortex</span>
+        </button>
+        <button class="cmdk-item" type="button" data-cmdk-action="anchor" data-cmdk-val="#tool-piesi" data-cmdk-kw="piesi archiver zip 7z rust macos 压缩 解压">
+          <span>Piesi — 现代原生 Mac 压缩 / 解压工具</span><span class="cmdk-item-meta">#tool-piesi</span>
+        </button>
+        <button class="cmdk-item" type="button" data-cmdk-action="anchor" data-cmdk-val="#tool-mailfabrica" data-cmdk-kw="mailfabrica email foxmail go wails cli mcp">
+          <span>MailFabrica — Go + Wails 桌面邮件客户端</span><span class="cmdk-item-meta">#tool-mailfabrica</span>
+        </button>
+        <button class="cmdk-item" type="button" data-cmdk-action="anchor" data-cmdk-val="#tool-tandem" data-cmdk-kw="tandem mac iphone clipboard ocr 截图 录屏 局域网">
+          <span>Tandem — Mac ↔ iPhone 加密局域网直传与截录屏</span><span class="cmdk-item-meta">#tool-tandem</span>
+        </button>
+        <div class="cmdk-group-label">站内快速导航</div>
+        <button class="cmdk-item" type="button" data-cmdk-action="anchor" data-cmdk-val="#tools" data-cmdk-kw="tools featured 实用工具">
+          <span>跳转到 · 02 实用工具展陈</span><span class="cmdk-item-meta">#tools</span>
+        </button>
+        <button class="cmdk-item" type="button" data-cmdk-action="anchor" data-cmdk-val="#matrix" data-cmdk-kw="repos matrix index 全部仓库">
+          <span>跳转到 · 03 全部仓库索引（10 个项目）</span><span class="cmdk-item-meta">#matrix</span>
+        </button>
+        <button class="cmdk-item" type="button" data-cmdk-action="url" data-cmdk-val="https://openfabrica.github.io/pstack-guide/" data-cmdk-kw="pstack skill 整理 guide claude code">
+          <span>Skill 整理 — pstack-guide ↗</span><span class="cmdk-item-meta">外部链接 ↗</span>
+        </button>
+      </div>
+      <div class="cmdk-foot">
+        <span>按 ESC 关闭 · 点击条目直达</span>
+        <span>OPENFABRICA LAUNCHER</span>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="/app.js"></script>
 </body>
 </html>

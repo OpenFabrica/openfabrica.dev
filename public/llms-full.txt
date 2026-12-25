@@ -2,16 +2,17 @@
 
 Website: https://openfabrica.dev/ (English) · https://openfabrica.dev/zh/ (中文) · https://openfabrica.dev/ja/ (日本語)
 GitHub: https://github.com/OpenFabrica
-Maintainer: Mike — X @daveylan2, GitHub rambocode. Writes about AI developer tools, vibe coding and open source at AI SOP Lab.
-Last updated: 2026-10-12
+Skills Guide: https://openfabrica.github.io/pstack-guide/
+Maintainer: Z.He — X @daveylan2, GitHub rambocode. Writes about AI developer tools, vibe coding and open source at AI SOP Lab.
+Last updated: 2026-12-25
 
 ## What is OpenFabrica?
 
-OpenFabrica is an open-source GitHub organization that builds native desktop apps, developer tools and local-first software for makers, builders and creatives. Its tagline is "Tools for makers, crafted in the open." Projects are written mainly in Swift (AppKit), Rust and TypeScript, and run on macOS, Windows, Linux and the web.
+OpenFabrica is an open-source GitHub organization that builds native desktop apps, developer tools and local-first software for makers, builders and creatives. Its tagline is "Tools for makers, crafted in the open." Projects are written mainly in Swift (AppKit), Rust, Go and TypeScript, and run on macOS, iOS, Windows, Linux and the web.
 
 ## Principles
 
-1. Native first — AppKit on the Mac, Rust where it counts. Apps that feel at home on your machine, not a browser in disguise.
+1. Native first — AppKit on the Mac, Rust and Go where it counts. Apps that feel at home on your machine, not a browser in disguise.
 2. Local first — your data stays on your disk. No forced accounts, no silent uploads; cloud features are opt-in.
 3. Open by default — source, issues and roadmaps live on GitHub. Fork it, fix it, ship your own version.
 4. Built with agents — a small crew working alongside AI coding agents, out in the open.
@@ -19,6 +20,7 @@ OpenFabrica is an open-source GitHub organization that builds native desktop app
 ## Projects
 
 ### Aster
+- Website: https://aster.foo
 - Repository: https://github.com/OpenFabrica/aster
 - What: One native macOS workspace for your terminal, files and previews.
 - Features: full VT100/xterm emulation with true color and mouse support; vertical, top or bottom tabs; recursive horizontal and vertical splits mixing terminals, file browsers, editors and previews; a file pane for source code, Markdown, images, PDFs, diffs, hex and agent transcripts; session restore and reusable .asterrecipe layouts; shell integration for zsh, Bash and fish; tracking of Claude Code and Codex session titles, status and completion notifications; native SSH tabs and remote workspaces; 24 built-in themes; updates via Sparkle 2.
@@ -27,21 +29,33 @@ OpenFabrica is an open-source GitHub organization that builds native desktop app
 - License: MIT.
 
 ### Glimmer (微明)
+- Website: https://glimmerinput.app
 - Repository: https://github.com/OpenFabrica/glimmer
 - What: A cross-platform input method written in Rust, derived from Qingjian (青简). Tagline: "输入的不只是文字。"
-- Features: sentence-level pinyin input with local-model reranking after a pause; a short translation beside each candidate in your chosen learning language; no uploads, accounts or usage reporting (optional cloud suggestions are off by default and go straight to a provider you configure); bundled Wubi 86, 98 and New Century codebooks.
-- Platforms: macOS (Input Method Kit), Windows (Text Services Framework), Linux (IBus / Fcitx).
-- Status: beta.
+- Features: sentence-level pinyin input with local-model reranking after a pause; a short translation beside each candidate in your chosen learning language (English, Japanese with ruby furigana, or Spanish); unfamiliar words highlighted in orange; no uploads, accounts or usage reporting (optional cloud suggestions are off by default and go straight to a provider you configure); bundled Wubi 86, 98 and New Century codebooks.
+- Platforms: macOS (Input Method Kit), Windows (Text Services Framework), Linux (IBus / Fcitx5).
 - License: GPL-3.0-or-later.
-
-### MailFabrica
-- Repository: https://github.com/OpenFabrica/mailfabrica
-- What: A native desktop email client in Rust with an egui interface, HTML email rendering and theme-based grouping. UI and workflow inspired by Foxmail.
 
 ### Cortex
 - Repository: https://github.com/rambocode/cortex-work (moving to OpenFabrica)
 - What: A team agent desktop workspace, available as an Electron desktop app and a Next.js web app.
 - Stack: TypeScript monorepo (Turbo, pnpm), React, React Query, Zustand, Electron, Next.js.
+
+### Piesi
+- Repository: https://github.com/OpenFabrica/piesi
+- What: A modern native macOS archiver with a cross-platform Rust core.
+- Features: automatic GBK filename encoding detection (no garbled Chinese filenames from Windows archives), Finder context menu and Quick Look spacebar preview without extracting, clean extraction skipping __MACOSX/.DS_Store, AES-256 encrypted zip/7z, multithreaded LZMA2, plus standalone CLI releases for Windows and Linux.
+- License: MIT OR Apache-2.0.
+
+### MailFabrica
+- Repository: https://github.com/OpenFabrica/mailfabrica
+- What: A fast desktop email client built with Go and Wails v3 with a Foxmail-style compact three-pane layout.
+- Features: multiple IMAP/SMTP accounts (QQ, NetEase, Gmail, iCloud, custom enterprise domains), incremental UID offline sync, unified inbox / unread / invoice views, subject-based conversation grouping, correspondence history, HTML rendering, AI assistant, CLI and MCP server.
+
+### Tandem
+- Repository: https://github.com/rambocode/tandem (moving to OpenFabrica)
+- What: Mac and iPhone clipboard, screenshot and screen recording bridge over encrypted local LAN.
+- Features: instant encrypted peer-to-peer LAN sync of clipboard, links, code, screenshots and files; built-in screenshot, OCR, screen recording and markup; zero accounts, zero cloud relays.
 
 ### Shishi (拾事)
 - Repository: https://github.com/rambocode/Shishi (moving to OpenFabrica)
@@ -51,14 +65,11 @@ OpenFabrica is an open-source GitHub organization that builds native desktop app
 
 ### Tidy
 - Repository: https://github.com/rambocode/tidy (moving to OpenFabrica)
-- What: A macOS disk space cleanup app.
-
-### Tandem
-- Repository: https://github.com/rambocode/tandem (moving to OpenFabrica)
+- What: A macOS disk space cleanup app that lists everything before deleting.
 
 ### Early stage
-- gridfabrica: https://github.com/OpenFabrica/gridfabrica (Rust)
-- wordfabrica: https://github.com/OpenFabrica/wordfabrica (Rust)
+- gridfabrica: https://github.com/OpenFabrica/gridfabrica (pure Rust spreadsheet for desktop and web)
+- wordfabrica: https://github.com/OpenFabrica/wordfabrica (pure Rust word processor reading & writing .docx)
 
 ## How to contribute
 
@@ -66,8 +77,8 @@ Star a repository, open an issue or send a pull request on GitHub. Contributions
 
 ## 中文简介
 
-OpenFabrica 是一个开源 GitHub 组织，专注于原生桌面应用、开发者工具和本地优先软件，由 Mike（X：@daveylan2，GitHub：rambocode）发起。主要项目：Aster（基于 Ghostty 引擎的原生 macOS 终端工作区，MIT 协议）、Glimmer 微明（Rust 编写的跨平台输入法，GPL-3.0-or-later）、MailFabrica（Rust 桌面邮件客户端）、Cortex（团队 AI Agent 桌面工作台）、拾事 Shishi（macOS 本地待办应用）、Tidy（macOS 磁盘清理）。
+OpenFabrica 是一个开源 GitHub 组织，专注于原生桌面应用、开发者工具和本地优先软件，由 Z.He（X：@daveylan2，GitHub：rambocode）发起。主要项目：Aster（基于 Ghostty 引擎的原生 macOS 终端工作区，aster.foo，MIT 协议）、Glimmer 微明（Rust 编写的跨平台输入法，glimmerinput.app，GPL-3.0-or-later）、Cortex（团队 AI Agent 桌面工作台）、Piesi（现代原生 Mac 压缩解压工具，Rust 核心 + 跨平台 CLI）、MailFabrica（Go + Wails v3 桌面邮件客户端，支持多账号、AI 助手、CLI 与 MCP）、Tandem（Mac 与 iPhone 加密局域网直传、截图、OCR 与录屏工具）、拾事 Shishi（macOS 本地待办应用）、Tidy（macOS 磁盘清理）、gridfabrica 与 wordfabrica。
 
 ## 日本語の概要
 
-OpenFabrica は、ネイティブデスクトップアプリ、開発者ツール、ローカルファーストなソフトウェアをつくるオープンソースの GitHub オーガニゼーションです。Mike（X：@daveylan2、GitHub：rambocode）がはじめました。主なプロジェクト：Aster（Ghostty エンジンで動くネイティブ macOS ターミナルワークスペース、MIT）、Glimmer（微明、Rust 製クロスプラットフォーム入力メソッド、GPL-3.0-or-later）、MailFabrica（Rust 製デスクトップメールクライアント）、Cortex（チーム向け AI エージェント・デスクトップワークスペース）、Shishi（拾事、macOS ローカル ToDo アプリ）、Tidy（macOS ディスククリーンアップ）。
+OpenFabrica は、ネイティブデスクトップアプリ、開発者ツール、ローカルファーストなソフトウェアをつくるオープンソースの GitHub オーガニゼーションです。Z.He（X：@daveylan2、GitHub：rambocode）がはじめました。主なプロジェクト：Aster（Ghostty エンジン搭載ネイティブ macOS ターミナルワークスペース、MIT）、Glimmer 微明（Rust 製クロスプラットフォーム入力メソッド、GPL-3.0-or-later）、Cortex（チーム＆AI エージェント作業環境）、Piesi（Rust コア採用ネイティブ macOS 圧縮ツール）、MailFabrica（Go + Wails v3 製デスクトップメールクライアント、AI・CLI・MCP 対応）、Tandem（Mac〜iPhone 暗号化 LAN クリップボード＆スクショツール）、Shishi（拾事、macOS ローカル ToDo アプリ）、Tidy（macOS ディスク整理）。
