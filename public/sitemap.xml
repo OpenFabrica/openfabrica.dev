@@ -49,6 +49,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://openfabrica.dev/games/"/>
   </url>
   <url>
+    <loc>https://openfabrica.dev/games/time-gardener/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://openfabrica.dev/games/shadow-architect/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://openfabrica.dev/games/close-the-popups/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>

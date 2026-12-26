@@ -18,6 +18,16 @@ class Game:
 
 
 GAMES = [
+    Game("time-gardener", "puzzle", {
+        "en": ("Time Gardener", "Turn the clock, grow trees into bridges, and bring the little fox home."),
+        "zh": ("时间园丁", "拨动时钟，让树长成桥，送小狐狸回家。"),
+        "ja": ("時間の庭師", "時計を回して木を橋に育て、子ぎつねを家へ帰そう。"),
+    }),
+    Game("shadow-architect", "puzzle", {
+        "en": ("Shadow Architect", "Move the blocks and the lamp. Build a path out of shadows."),
+        "zh": ("影子建筑师", "摆积木和灯，用影子给小人搭路。"),
+        "ja": ("影の建築家", "積み木とランプを動かして、影で道をつくろう。"),
+    }),
     Game("close-the-popups", "minute", {
         "en": ("Close the Popups", "60 seconds. Close as many as you can."),
         "zh": ("关掉弹窗", "60 秒，关得越多越好。"),
@@ -78,6 +88,7 @@ PAGE_TEXT = {
         "heading": "Play a round",
         "lead": "Free browser games. No download, no sign-up. In-game text is in Chinese.",
         "all": "All",
+        "puzzle": "Puzzles",
         "minute": "One minute a round",
         "kids": "Ages 6–10",
         "filters": "Filter games",
@@ -90,6 +101,7 @@ PAGE_TEXT = {
         "heading": "来一局",
         "lead": "免费网页小游戏，打开就能玩，不用下载，不用登录。",
         "all": "全部",
+        "puzzle": "解谜",
         "minute": "一分钟一局",
         "kids": "6–10 岁",
         "filters": "筛选游戏",
@@ -102,6 +114,7 @@ PAGE_TEXT = {
         "heading": "ひと勝負",
         "lead": "無料のブラウザゲーム。ダウンロードも登録も不要。ゲーム内の文字は中国語です。",
         "all": "すべて",
+        "puzzle": "パズル",
         "minute": "1 分でひと勝負",
         "kids": "6〜10 歳",
         "filters": "ゲームを絞り込む",

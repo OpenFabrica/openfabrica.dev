@@ -46,7 +46,7 @@ T = [
     ("Flagships", "旗舰项目", "フラッグシップ", "node"),
     ("Games", "游戏", "ゲーム", "node"),
     ("\"/games/\"", "\"/zh/games/\"", "\"/ja/games/\"", "raw"),
-    ("Games — One-minute browser games", "小游戏 — 一分钟一局的网页小游戏", "ゲーム — 1 分で遊べるブラウザゲーム", "node"),
+    ("Games — Free browser games", "小游戏 — 免费网页小游戏", "ゲーム — 無料のブラウザゲーム", "node"),
     ("Tools", "实用工具", "実用ツール", "node"),
     ("All Repos", "全部仓库", "全リポジトリ", "node"),
     ("Skills Guide", "Skill 整理", "Skill まとめ", "node"),
