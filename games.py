@@ -213,7 +213,7 @@ def render_games_page(code: str, home_html: str, langs: dict) -> str:
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="{text["title"]}">
 <meta property="og:description" content="{text["lead"]}">
-<meta property="og:image" content="{BASE}/images/games/index-og.jpg">
+<meta property="og:image" content="{BASE}/images/games/index-og-{code}.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="{cfg["og_locale"]}">

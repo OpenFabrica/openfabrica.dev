@@ -15,7 +15,7 @@ OpenFabrica 官网，静态站点，部署在 Cloudflare Workers（Static Assets
 
 - `games.py`：游戏清单、三种语言的名称和简介，以及 `/games/` 主页模板
 - `sync_games.py`：构建 `../games` 里的游戏，复制到 `public/games/<目录>/`，并写入分享信息
-- `public/images/games/`：`<目录>.jpg` 是卡片图，`<目录>-og.jpg` 是分享大图
+- `public/images/games/`：`<目录>.jpg` 是卡片图，`<目录>-og.jpg` 是分享大图，`index-og-<语言>.jpg` 是游戏首页的分享大图
 
 更新一款游戏：运行 `python3 sync_games.py <目录>`，再部署。
 
