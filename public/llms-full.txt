@@ -75,6 +75,7 @@ OpenFabrica is an open-source GitHub organization that builds native desktop app
 
 Free browser games at https://openfabrica.dev/games/. No download, no sign-up. In-game text is in Chinese.
 
+- [The Last Sound 最后一个声音](https://openfabrica.dev/games/last-sound/): Pitch dark. Sound lights your way, and draws the monsters.
 - [Time Gardener 时间园丁](https://openfabrica.dev/games/time-gardener/): Turn the clock, grow trees into bridges, and bring the little fox home.
 - [Shadow Architect 影子建筑师](https://openfabrica.dev/games/shadow-architect/): Move the blocks and the lamp. Build a path out of shadows.
 - [Close the Popups 关掉弹窗](https://openfabrica.dev/games/close-the-popups/): 60 seconds. Close as many as you can.

@@ -18,6 +18,11 @@ class Game:
 
 
 GAMES = [
+    Game("last-sound", "puzzle", {
+        "en": ("The Last Sound", "Pitch dark. Sound lights your way, and draws the monsters."),
+        "zh": ("最后一个声音", "出声才能看见路，也会引来怪物。"),
+        "ja": ("最後の音", "音を出すと道が見える。でも怪物も寄ってくる。"),
+    }),
     Game("time-gardener", "puzzle", {
         "en": ("Time Gardener", "Turn the clock, grow trees into bridges, and bring the little fox home."),
         "zh": ("时间园丁", "拨动时钟，让树长成桥，送小狐狸回家。"),
