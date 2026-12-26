@@ -16,6 +16,21 @@ Principles: native first (Swift/AppKit on macOS, Rust and Go where it counts), l
 - [Tidy](https://github.com/rambocode/tidy): macOS disk space cleanup app that lists everything before deleting. Moving to the OpenFabrica org.
 - Early stage: [gridfabrica](https://github.com/OpenFabrica/gridfabrica) (pure Rust spreadsheet for desktop and web), [wordfabrica](https://github.com/OpenFabrica/wordfabrica) (pure Rust word processor with native .docx support).
 
+## Games
+
+Free browser games at https://openfabrica.dev/games/. No download, no sign-up. In-game text is in Chinese.
+
+- [Close the Popups 关掉弹窗](https://openfabrica.dev/games/close-the-popups/): 60 seconds. Close as many as you can.
+- [Park in the Dark 摸黑停车](https://openfabrica.dev/games/park-in-the-dark/): No headlights, pitch-black garage. Hit the wall and you pay.
+- [Slack-Off Master 摸鱼大师](https://openfabrica.dev/games/slack-off-master/): Hold to slack off. Let go before the boss turns around.
+- [Odd Color Out 哪块颜色不对](https://openfabrica.dev/games/odd-color-out/): One tile is a different color. One wrong tap ends it.
+- [Cut in Half 一刀两半](https://openfabrica.dev/games/cut-in-half/): A strange new shape every day. One cut, two equal halves.
+- [Monster Eats Numbers 怪兽吃数字](https://openfabrica.dev/games/monster-eats-numbers/): Feed the monster numbers that add up.
+- [Robot Go Home 小机器人回家](https://openfabrica.dev/games/robot-go-home/): Line up the arrows and bring the robot home.
+- [Save the Chick 画线救小鸡](https://openfabrica.dev/games/draw-to-save-chick/): Draw a line to stop the falling rocks.
+- [Pizza Shop 披萨小店](https://openfabrica.dev/games/pizza-shop/): Cut the right slices, add the right toppings.
+- [Shadow Detective 影子侦探](https://openfabrica.dev/games/shadow-detective/): Turn the blocks until the shadow matches.
+
 ## Guides
 
 - [pstack Skills Guide](https://openfabrica.github.io/pstack-guide/): Curated guide to 60 Claude Code engineering skills and 24 engineering principles.

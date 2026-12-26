@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#8f3f22" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <title>摸黑停车</title>
+    <script type="module" crossorigin src="./assets/index-2AVrUgYD.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CqzQPr_f.css">
+    <link rel="canonical" href="https://openfabrica.dev/games/park-in-the-dark/">
+    <meta name="description" content="车灯坏了，车库全黑。撞墙你赔。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://openfabrica.dev/games/park-in-the-dark/">
+    <meta property="og:title" content="摸黑停车">
+    <meta property="og:description" content="车灯坏了，车库全黑。撞墙你赔。">
+    <meta property="og:image" content="https://openfabrica.dev/images/games/park-in-the-dark-og.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+  </head>
+  <body>
+    <main id="game" data-phase="title">
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <button id="brake" type="button" aria-label="上班"></button>
+      <header>
+        <span id="progress"></span>
+        <strong id="balance"></strong>
+        <button id="toggle-sound" type="button"></button>
+      </header>
+      <section id="briefing">
+        <h1 id="briefing-title"></h1>
+        <p id="briefing-detail"></p>
+        <span id="start-prompt"></span>
+      </section>
+      <section id="outcome" aria-live="polite">
+        <strong id="outcome-title"></strong>
+        <span id="outcome-amount"></span>
+      </section>
+      <section id="settlement" hidden>
+        <img id="receipt" alt="" />
+        <p id="rival-comparison"></p>
+        <div class="actions">
+          <a id="post-to-x" target="_blank" rel="noopener">发到 X</a>
+          <button id="play-again" type="button">再上一天班</button>
+          <button id="save-receipt" type="button">存账单图</button>
+          <button id="copy-result" type="button">复制文字</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

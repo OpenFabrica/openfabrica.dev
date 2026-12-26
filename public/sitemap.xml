@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://openfabrica.dev/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://openfabrica.dev/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openfabrica.dev/zh/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://openfabrica.dev/ja/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://openfabrica.dev/zh/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://openfabrica.dev/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openfabrica.dev/zh/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://openfabrica.dev/ja/"/>
@@ -18,10 +18,74 @@
   </url>
   <url>
     <loc>https://openfabrica.dev/ja/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://openfabrica.dev/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openfabrica.dev/zh/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://openfabrica.dev/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://openfabrica.dev/"/>
+  </url>
+  <url>
+    <loc>https://openfabrica.dev/games/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://openfabrica.dev/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openfabrica.dev/zh/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://openfabrica.dev/ja/games/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openfabrica.dev/games/"/>
+  </url>
+  <url>
+    <loc>https://openfabrica.dev/zh/games/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://openfabrica.dev/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openfabrica.dev/zh/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://openfabrica.dev/ja/games/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openfabrica.dev/games/"/>
+  </url>
+  <url>
+    <loc>https://openfabrica.dev/ja/games/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://openfabrica.dev/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://openfabrica.dev/zh/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://openfabrica.dev/ja/games/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://openfabrica.dev/games/"/>
+  </url>
+  <url>
+    <loc>https://openfabrica.dev/games/close-the-popups/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://openfabrica.dev/games/park-in-the-dark/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://openfabrica.dev/games/slack-off-master/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://openfabrica.dev/games/odd-color-out/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://openfabrica.dev/games/cut-in-half/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://openfabrica.dev/games/monster-eats-numbers/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://openfabrica.dev/games/robot-go-home/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://openfabrica.dev/games/draw-to-save-chick/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://openfabrica.dev/games/pizza-shop/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://openfabrica.dev/games/shadow-detective/</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
 </urlset>

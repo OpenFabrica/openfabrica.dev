@@ -277,9 +277,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 }
 
 .main-nav a:hover,
-.main-nav a.is-active { color: var(--white); }
+.main-nav a.is-active,
+.main-nav a[aria-current="page"] { color: var(--white); }
 
-.main-nav a.is-active::after {
+.main-nav a.is-active::after,
+.main-nav a[aria-current="page"]::after {
   content: "";
   position: absolute;
   left: 0;
@@ -1270,6 +1272,25 @@ body[data-motion="on"] .glimmer-caret { animation: glimmer-blink 1.05s steps(1, 
 .cmdk-item-meta { font: 10.5px var(--mono); color: #8c92a5; }
 .cmdk-foot { display: flex; justify-content: space-between; padding: 9px 16px; border-top: 1px solid var(--line); background: #0e1017; font: 10px var(--mono); color: #7c8294; }
 
+.games-section { padding-block: 72px 88px; }
+.games-section h1 { font-size: clamp(44px, 6vw, 80px); letter-spacing: -0.045em; line-height: 1.1; }
+.games-lead { margin-top: 16px; font-size: 17px; color: var(--muted); }
+.games-section .filter-tabs { margin-top: 40px; scroll-margin-top: 96px; }
+.games-section .filter-btn { min-height: 44px; }
+
+.game-shelf { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px 24px; }
+.game-card { display: flex; flex-direction: column; }
+.game-card img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; background: var(--surface); transition: transform 0.2s ease; }
+@media (hover: hover) { .game-card:hover img { transform: translateY(-6px); } }
+.game-card h2 { margin-top: 14px; font-size: 19px; letter-spacing: -0.02em; }
+.game-card p { margin-top: 4px; font-size: 14px; line-height: 1.6; color: var(--muted); }
+
+.game-pagination { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 48px; }
+.page-btn { min-width: 44px; min-height: 44px; padding: 0 14px; border: 1px solid var(--line); background: none; font-size: 14px; font-variant-numeric: tabular-nums; color: var(--muted); }
+.page-btn:hover:not(:disabled) { color: var(--white); border-color: var(--line-strong); }
+.page-btn[aria-current="page"] { background: var(--accent-soft); border-color: var(--accent-border); color: #ffd0bf; }
+.page-btn:disabled { opacity: 0.4; cursor: default; }
+
 /* ==========================================================================
    RESPONSIVE BREAKPOINTS
    ========================================================================== */
@@ -1283,7 +1304,11 @@ body[data-motion="on"] .glimmer-caret { animation: glimmer-blink 1.05s steps(1, 
 }
 
 @media (max-width: 900px) {
-  .main-nav { display: none; }
+  html { scroll-padding-top: 120px; }
+  .header-row { flex-wrap: wrap; row-gap: 0; min-height: 60px; }
+  .main-nav { order: 1; flex: 0 0 100vw; margin-inline: calc(50% - 50vw); padding-inline: calc(50vw - 50%); gap: 24px; overflow-x: auto; scrollbar-width: none; border-top: 1px solid var(--line); }
+  .main-nav::-webkit-scrollbar { display: none; }
+  .main-nav a { font-size: 14px; }
   .header-socials { margin-left: auto; border-left: 0; padding-left: 0; }
   .section-heading { flex-direction: column; align-items: flex-start; gap: 16px; }
   .fog-specs { grid-template-columns: 1fr; }
@@ -1312,6 +1337,10 @@ body[data-motion="on"] .glimmer-caret { animation: glimmer-blink 1.05s steps(1, 
   .faq-trigger { grid-template-columns: 36px minmax(0, 1fr) 24px; gap: 10px; }
   .faq-panel { padding: 0 12px 22px 46px; }
   .wordmark-badge { display: none; }
+  .games-section { padding-block: 40px 56px; }
+  .games-section .filter-tabs { margin-top: 28px; scroll-margin-top: 124px; }
+  .game-shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 14px; }
+  .game-card h2 { font-size: 17px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

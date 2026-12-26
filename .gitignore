@@ -2,3 +2,4 @@ node_modules/
 .wrangler/
 .DS_Store
 designs/
+__pycache__/

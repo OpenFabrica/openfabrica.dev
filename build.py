@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
-"""Build EN / ZH / JA pages from i18n/template.html.
+"""Build EN / ZH / JA home pages from i18n/template.html and games pages from games.py.
 
 Usage:  python3 build.py
 Edit English copy in i18n/template.html, then add/adjust the matching
 translation in T below. Every English string must be found in the template,
 or the build fails (so translations never silently go stale).
 """
+import re
+from hashlib import sha256
 from pathlib import Path
+
+from games import BASE, games_path, render_games_page
 
 ROOT = Path(__file__).parent
 TEMPLATE = (ROOT / "i18n" / "template.html").read_text(encoding="utf-8")
-BASE = "https://openfabrica.dev"
 
 LANGS = {
     "en": {"path": "/", "out": "public/index.html", "html": "en", "og_locale": "en_US", "og": "/og.png"},
@@ -41,6 +44,9 @@ T = [
     # ---------- nav ----------
     ("Skip to content", "跳至正文", "本文へスキップ", "node"),
     ("Flagships", "旗舰项目", "フラッグシップ", "node"),
+    ("Games", "游戏", "ゲーム", "node"),
+    ("\"/games/\"", "\"/zh/games/\"", "\"/ja/games/\"", "raw"),
+    ("Games — One-minute browser games", "小游戏 — 一分钟一局的网页小游戏", "ゲーム — 1 分で遊べるブラウザゲーム", "node"),
     ("Tools", "实用工具", "実用ツール", "node"),
     ("All Repos", "全部仓库", "全リポジトリ", "node"),
     ("Skills Guide", "Skill 整理", "Skill まとめ", "node"),
@@ -383,6 +389,14 @@ T = [
 ]
 
 
+def stamp_assets(html: str) -> str:
+    def add_fingerprint(match: re.Match) -> str:
+        fingerprint = sha256((ROOT / "public" / match["path"]).read_bytes()).hexdigest()[:10]
+        return f'{match["attribute"]}="/{match["path"]}?v={fingerprint}"'
+
+    return re.sub(r'(?P<attribute>href|src)="/(?P<path>[\w./-]+\.(?:css|js|jpg))"', add_fingerprint, html)
+
+
 def build(code: str) -> str:
     cfg = LANGS[code]
     s = TEMPLATE
@@ -407,7 +421,12 @@ def build(code: str) -> str:
 
 if __name__ == "__main__":
     for code, cfg in LANGS.items():
-        out = ROOT / cfg["out"]
-        out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(build(code), encoding="utf-8")
-        print("wrote", out.relative_to(ROOT))
+        home_html = build(code)
+        pages = {
+            ROOT / cfg["out"]: home_html,
+            ROOT / "public" / games_path(cfg["path"]).strip("/") / "index.html": render_games_page(code, home_html, LANGS),
+        }
+        for out, html in pages.items():
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(stamp_assets(html), encoding="utf-8")
+            print("wrote", out.relative_to(ROOT))
